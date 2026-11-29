@@ -1,0 +1,144 @@
+1
+00:00:00,150 --> 00:00:00,905
+In this world,
+
+2
+00:00:00,905 --> 00:00:02,792
+every time the player loads a save,
+
+3
+00:00:02,792 --> 00:00:03,762
+everything resets.
+
+4
+00:00:03,902 --> 00:00:05,626
+Crashed cars fix themselves.
+
+5
+00:00:05,626 --> 00:00:07,166
+Broken windows grow back.
+
+6
+00:00:07,306 --> 00:00:10,059
+Even the guy who got hit by a bus gets up and buys a hot dog.
+
+7
+00:00:10,199 --> 00:00:11,684
+And nobody remembers anything.
+
+8
+00:00:11,824 --> 00:00:12,418
+Except me.
+
+9
+00:00:12,718 --> 00:00:14,118
+I'm Nico. I'm an NPC.
+
+10
+00:00:14,118 --> 00:00:17,784
+My only job is to walk from the bus stop to the corner.
+
+11
+00:00:17,784 --> 00:00:18,317
+Forever.
+
+12
+00:00:18,457 --> 00:00:19,462
+But I remember everything.
+
+13
+00:00:19,762 --> 00:00:22,048
+My dad's car has been stolen 4,000 times.
+
+14
+00:00:22,188 --> 00:00:25,383
+The player has crashed into my bus stop 300 times.
+
+15
+00:00:25,523 --> 00:00:28,558
+So I started leaving notes for myself,
+
+16
+00:00:28,558 --> 00:00:31,273
+behind the dumpster. Day 1. Day 2.
+
+17
+00:00:31,273 --> 00:00:31,912
+Day 900.
+
+18
+00:00:32,052 --> 00:00:33,893
+Then one night, at 2:13 AM,
+
+19
+00:00:33,893 --> 00:00:35,530
+something was different.
+
+20
+00:00:35,880 --> 00:00:37,472
+The player didn't steal a car.
+
+21
+00:00:37,472 --> 00:00:39,328
+He didn't run. He just stood there,
+
+22
+00:00:39,328 --> 00:00:40,071
+staring at me.
+
+23
+00:00:40,211 --> 00:00:41,460
+Then a truck lost control.
+
+24
+00:00:41,600 --> 00:00:43,318
+Game over. For both of us.
+
+25
+00:00:43,618 --> 00:00:44,086
+Reload.
+
+26
+00:00:44,336 --> 00:00:46,054
+He came back earlier.
+
+27
+00:00:46,054 --> 00:00:49,164
+The truck hit us again. Reload. Again.
+
+28
+00:00:49,164 --> 00:00:49,900
+47 times.
+
+29
+00:00:50,040 --> 00:00:50,558
+On try 48,
+
+30
+00:00:50,558 --> 00:00:52,993
+he grabbed my arm and pulled me out of the way.
+
+31
+00:00:53,133 --> 00:00:55,025
+Then I saw it. Behind the dumpster,
+
+32
+00:00:55,025 --> 00:00:57,025
+next to my notes, in his handwriting.
+
+33
+00:00:57,325 --> 00:01:01,457
+Day 1. Day 2. Day 900. Save Nico.
+
+34
+00:01:01,907 --> 00:01:02,778
+In this world,
+
+35
+00:01:02,778 --> 00:01:05,330
+nobody remembers when the player reloads.
+
+36
+00:01:05,330 --> 00:01:06,823
+Except me. And now, him.
+
