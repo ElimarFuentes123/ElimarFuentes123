@@ -5,8 +5,8 @@ import * as THREE from 'three';
 export { THREE };
 
 export const W = 1080, H = 1920; // logical layout units for captions/overlays
-// Output 1440x2560 (2K vertical): YouTube serves 1440p uploads with its higher-bitrate encoder.
-export const OUT_SCALE = 4 / 3;
+// Output 1080x1920 (user's choice 2026-11-29: phone-playable 1080p). Set 4 / 3 for a 2K master.
+export const OUT_SCALE = 1;
 export const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 renderer.setPixelRatio(OUT_SCALE);
 renderer.setSize(W, H, false);
