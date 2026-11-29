@@ -1,0 +1,42 @@
+{
+  "title": "Ranking animals by how fast they'd betray you 🐾 #shorts",
+  "topic": "HOW FAST THEY'D BETRAY YOU",
+  "tts": {"engine": "piper", "voice": "en_US-ryan-high", "length_scale": 0.88, "note": "user asked for the Ryan voice from the GTA 6 ranking video"},
+  "gap": 0.12,
+  "lines": [
+    {"seg": "hook", "text": "Ranking animals by how fast they'd *betray* you."},
+    {"seg": "hook", "text": "And number one? Already *did*."},
+
+    {"seg": "r5", "text": "Number five. The *dog*."},
+    {"seg": "r5", "text": "Loyal. Ride or die. Would fight the *mailman* for you."},
+    {"seg": "r5", "text": "But drop *one* chicken nugget?"},
+    {"seg": "r5", "text": "Yeah. You're on your *own*, buddy.", "meme": "blank_stare"},
+
+    {"seg": "r4", "text": "Number four. The *goldfish*."},
+    {"seg": "r4", "text": "It's not betrayal if he *forgot* who you are."},
+    {"seg": "r4", "text": "Three seconds. You're a *stranger* now."},
+
+    {"seg": "r3", "text": "Number three. The *parrot*."},
+    {"seg": "r3", "text": "Certified *snitch*."},
+    {"seg": "r3", "text": "Say *one* thing about your mom's Thanksgiving turkey,"},
+    {"seg": "r3", "text": "and he's repeating it at dinner. *Louder*."},
+
+    {"seg": "r2", "text": "Number two. The *raccoon*."},
+    {"seg": "r2", "text": "Acts like your friend. Tiny little *hands*."},
+    {"seg": "r2", "text": "Then robs your trash, your snacks, and your garage like it's a *heist* movie.", "meme": "running"},
+
+    {"seg": "r1", "text": "And number one."},
+    {"seg": "r1", "text": "The *cat*.", "meme": "what"},
+    {"seg": "r1", "text": "He doesn't need to betray you. He's been *planning* it since day one."},
+    {"seg": "r1", "text": "You don't own a cat. The cat owns a *hostage*."},
+
+    {"seg": "outro", "text": "Who would you put at number one? Comment below."}
+  ],
+  "ranks": {
+    "r5": {"n": 5, "animal": "DOG", "emoji": "🐶", "tier": "D", "verdict": "SOLD YOU FOR A NUGGET"},
+    "r4": {"n": 4, "animal": "GOLDFISH", "emoji": "🐠", "tier": "C", "verdict": "FORGOT YOU EXIST"},
+    "r3": {"n": 3, "animal": "PARROT", "emoji": "🦜", "tier": "B", "verdict": "CERTIFIED SNITCH"},
+    "r2": {"n": 2, "animal": "RACCOON", "emoji": "🦝", "tier": "A", "verdict": "TRASH HEIST"},
+    "r1": {"n": 1, "animal": "CAT", "emoji": "🐱", "tier": "S", "verdict": "ALREADY BETRAYED YOU"}
+  }
+}
