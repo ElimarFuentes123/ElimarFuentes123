@@ -1,0 +1,30 @@
+{
+ "title": "In this town, every lost dog comes home in 24 hours",
+ "tts": {"engine": "kokoro", "voice": "am_liam", "speed": 0.96, "pitch": 0, "note": "channel voice match (ElevenLabs Liam TX3LPaxmHKxFdv7VOQHJ)"},
+ "gap": 0.16,
+ "musicSwitchLine": 3,
+ "hook": {"text": "Every lost dog comes home…|except ONE 🐶", "dur": 2.2},
+ "endCard": "Follow for the next town 🏘️",
+ "lines": [
+  { "text": "In this town, every lost dog comes home in less than *24 hours*. Every single one.", "shots": ["posters_wall", "dog_return"], "grade": "happy", "pop": [["🐶", 0.6]], "sfx": [["pop", 0.6]] },
+  { "text": "The Hendersons' beagle bolted during the Fourth of July fireworks. Home by *breakfast*.", "shots": ["fireworks", "beagle_home"], "grade": "happy", "pop": [["🎆", 0.25], ["🍳", 0.85]], "sfx": [["thunder_small", 0.2], ["pop", 0.85]] },
+  { "text": "Mrs. Kim's poodle chased a squirrel into the next county. Back before *lunch*.", "shots": ["poodle_chase", "poodle_home"], "grade": "happy", "pop": [["🐿️", 0.3]] },
+  { "text": "Except *one* dog. The one on the oldest poster in town.", "shots": ["old_poster_wide"], "grade": "cool" },
+  { "text": "It's still taped inside the post office window. *Buddy*. Missing since *1994*.", "shots": ["poster_close"], "grade": "cool", "sfx": [["heartbeat", 0.6]] },
+  { "text": "And then there's Mister Walt, our mailman.", "shots": ["walt_route"], "grade": "warm" },
+  { "text": "He finishes his route at four, but he never goes straight home.", "shots": ["walt_clock"], "grade": "warm", "pop": [["🕓", 0.4]] },
+  { "text": "Every evening, he walks the woods behind the park, with a leash and a flashlight.", "shots": ["walt_woods"], "grade": "night" },
+  { "text": "And his mailbag is always full of *dog treats*.", "shots": ["treats"], "grade": "warm", "pop": [["🦴", 0.6]] },
+  { "text": "Then, during a thunderstorm, my dog Pepper ran off.", "shots": ["storm_run"], "grade": "night", "rain": true, "sfx": [["thunder", 0.3]] },
+  { "text": "We searched all night. *Nothing*.", "shots": ["search_night"], "grade": "night", "rain": true, "pause": 0.35 },
+  { "text": "The next morning, somebody knocked on our door.", "shots": ["knock_door"], "grade": "cool", "sfx": [["knock", 0.55]] },
+  { "text": "It was Mister Walt. Soaking wet. Holding *Pepper*.", "shots": ["walt_pepper", "pepper_close"], "grade": "warm", "pause": 0.3 },
+  { "text": "He found her six miles away, down by the creek.", "shots": ["creek"], "grade": "warm" },
+  { "text": "So I asked him about Buddy.", "shots": ["ask_buddy"], "grade": "warm", "pause": 0.35 },
+  { "text": "He said, Buddy was my dog. I was nine. He never came home.", "shots": ["flashback", "walt_sad"], "grade": "flashback", "pause": 0.4 },
+  { "text": "So for thirty years, Mister Walt made sure nobody else's dog stayed lost.", "shots": ["dogs_montage"], "grade": "warm", "pause": 0.35 },
+  { "text": "That night, the whole street put up one new poster.", "shots": ["street_poster"], "grade": "warm" },
+  { "text": "Not lost. *Found*. Thank you, Mister Walt.", "shots": ["poster_found", "walt_smile"], "grade": "happy", "pop": [["❤️", 0.5]], "sfx": [["sparkle", 0.3]], "pause": 0.4 },
+  { "text": "In this town, every lost dog comes home. Because one *never* did.", "shots": ["end_pull"], "grade": "warm" }
+ ]
+}

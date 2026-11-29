@@ -4,9 +4,11 @@
 import * as THREE from 'three';
 export { THREE };
 
-export const W = 1080, H = 1920;
+export const W = 1080, H = 1920; // logical layout units for captions/overlays
+// Output 1440x2560 (2K vertical): YouTube serves 1440p uploads with its higher-bitrate encoder.
+export const OUT_SCALE = 4 / 3;
 export const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
-renderer.setPixelRatio(1);
+renderer.setPixelRatio(OUT_SCALE);
 renderer.setSize(W, H, false);
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -243,7 +245,7 @@ const clouds = new THREE.Group(); sky.add(clouds);
     for (let k = 0; k < 5; k++) { const s = new THREE.Mesh(new THREE.SphereGeometry(30 + r() * 25, 12, 8), cm); s.position.set((k - 2) * 38, r() * 20, 0); g.add(s); } clouds.add(g); } }
 
 export const sun = new THREE.DirectionalLight('#fff4e0', 3.2);
-sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096);
 Object.assign(sun.shadow.camera, { left: -32, right: 32, top: 32, bottom: -32, near: 1, far: 160 });
 sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.02;
 scene.add(sun, sun.target);
@@ -617,11 +619,80 @@ export const effects = {
 const props = [];
 export function prop(p) { props.push(p); return p; }
 
+// ---------- editing pack (hook card, emoji pop-ups, end card, color grades) ----------
+const GRADES = {
+  happy: 'saturate(1.18) brightness(1.04) contrast(1.03)',
+  warm: 'saturate(1.08) sepia(0.12) brightness(1.03)',
+  cool: 'saturate(0.92) hue-rotate(-6deg) contrast(1.04)',
+  night: 'contrast(1.1) saturate(0.9) brightness(0.98)',
+  flashback: 'sepia(0.65) contrast(0.92) brightness(1.06) saturate(0.85)',
+};
+let PACK = { hook: null, endCard: null, duration: 0, lines: [] };
+function strokeText(ctx, text, x, y, size, fill = '#ffffff', stroke = '#111') {
+  ctx.font = `800 ${size}px Cap, "Noto Color Emoji"`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  ctx.lineWidth = size * 0.18; ctx.strokeStyle = stroke; ctx.strokeText(text, x, y); ctx.fillStyle = fill; ctx.fillText(text, x, y);
+}
+function drawPack(ctx, time, s, line) {
+  const { hook, endCard, duration } = PACK;
+  if (hook && time < hook.dur) {
+    const a = Math.min(1, time / 0.15) * Math.min(1, (hook.dur - time) / 0.25);
+    const sc = 1 + 0.12 * Math.max(0, 1 - time / 0.18);
+    ctx.save(); ctx.globalAlpha = a; ctx.translate(W / 2, H * 0.2); ctx.scale(sc, sc);
+    ctx.fillStyle = 'rgba(0,0,0,0.55)'; ctx.beginPath(); ctx.roundRect(-470, -125, 940, 250, 40); ctx.fill();
+    const [l1, l2] = hook.text.split('|');
+    strokeText(ctx, l1, 0, -48, 64, '#ffffff'); if (l2) strokeText(ctx, l2, 0, 48, 78, '#E8FF3A');
+    ctx.restore();
+  }
+  for (const [txt, frac] of line.pop || []) {
+    const t0 = line.start + (line.end - line.start) * frac, dt = time - t0;
+    if (dt < 0 || dt > 1.1) continue;
+    const sc = dt < 0.15 ? 0.3 + dt / 0.15 * 0.9 : 1.2 - Math.min(0.2, (dt - 0.15) * 0.6);
+    ctx.save(); ctx.globalAlpha = Math.min(1, (1.1 - dt) / 0.25); ctx.translate(W * 0.74, H * 0.43 - dt * 40); ctx.rotate(-0.12); ctx.scale(sc, sc);
+    ctx.font = '150px "Noto Color Emoji"'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, 0, 0); ctx.restore();
+  }
+  if (endCard && time > duration - 2.4) {
+    const dt = time - (duration - 2.4), a = Math.min(1, dt / 0.2);
+    const sc = 1 + 0.15 * Math.max(0, 1 - dt / 0.2);
+    ctx.save(); ctx.globalAlpha = a; ctx.translate(W / 2, H * 0.24); ctx.scale(sc, sc);
+    ctx.fillStyle = '#e53935'; ctx.beginPath(); ctx.roundRect(-430, -70, 860, 140, 70); ctx.fill();
+    strokeText(ctx, endCard, 0, 4, 58, '#ffffff', 'rgba(0,0,0,0.35)');
+    ctx.restore();
+  }
+}
+
+// ---------- blocky dog ----------
+export function makeDog({ body = '#c8913f', patch = '#ffffff', ear = '#7a4a1f', size = 1, collar = '#e53935' } = {}) {
+  const root = new THREE.Group(); scene.add(root);
+  const g = new THREE.Group(); g.scale.setScalar(size); root.add(g);
+  const bm = mat(body), pm = mat(patch), em = mat(ear);
+  const torso = box(1.0, 0.55, 0.5, bm, 0, 0.75, 0, g); box(0.62, 0.3, 0.52, pm, 0.12, 0.62, 0, g, false);
+  const head = new THREE.Group(); head.position.set(0.55, 1.05, 0); g.add(head);
+  box(0.42, 0.42, 0.42, bm, 0.05, 0, 0, head); box(0.26, 0.2, 0.3, pm, 0.3, -0.08, 0, head); box(0.08, 0.08, 0.1, mat('#1a1a1a'), 0.44, -0.02, 0, head, false);
+  for (const s of [-1, 1]) { box(0.06, 0.07, 0.07, mat('#1a1a1a'), 0.27, 0.08, s * 0.12, head, false); const e = box(0.1, 0.32, 0.14, em, -0.02, -0.02, s * 0.25, head); e.rotation.x = s * 0.15; }
+  box(0.08, 0.08, 0.52, mat(collar), 0.38, 0.92, 0, g, false);
+  const legs = [[0.35, 0.18], [0.35, -0.18], [-0.35, 0.18], [-0.35, -0.18]].map(([x, z]) => { const p = new THREE.Group(); p.position.set(x, 0.55, z); g.add(p); box(0.16, 0.55, 0.16, bm, 0, -0.27, 0, p); return p; });
+  const tail = new THREE.Group(); tail.position.set(-0.5, 0.92, 0); g.add(tail); box(0.08, 0.38, 0.08, bm, 0, 0.17, 0, tail).rotation.z = 0.5;
+  const dog = { root, head, legs, tail, size };
+  dog.place = (x, y, z, ry = 0) => { root.position.set(x, y, z); root.rotation.set(0, ry, 0); root.visible = true; return dog; };
+  dog.pose = ({ walk = 0, amp = 0, wag = 0, sit = false, headX = 0, headY = 0 } = {}) => {
+    legs.forEach((l, i) => (l.rotation.z = Math.sin(walk + (i % 2 ? Math.PI : 0) + (i > 1 ? Math.PI / 2 : 0)) * amp));
+    if (sit) { legs[2].rotation.z = 1.2; legs[3].rotation.z = 1.2; g.rotation.z = 0.35; } else g.rotation.z = 0;
+    tail.rotation.x = Math.sin(wag * 18) * 0.6; head.rotation.set(headY, 0, headX);
+    g.position.y = amp ? Math.abs(Math.sin(walk)) * 0.05 * amp : 0;
+    return dog;
+  };
+  dog.hide = () => (root.visible = false);
+  root.visible = false; dogs.push(dog);
+  return dog;
+}
+export const dogs = [];
+
 const FILLER = new Set(['a', 'an', 'the', 'and', 'of', 'to', 'in', 'on', 'it', 'is', 'was', 'i', 'my', 'he', 'his', 'her', 'for', 'at', 'so', 'but', 'with', 'that', 'just']);
 
 export async function run({ timings, shots, captionStyle = 'lime', perFrame, overlay }) {
   const T = timings;
   const out = document.getElementById('out'), ctx = out.getContext('2d');
+  out.width = Math.round(W * OUT_SCALE); out.height = Math.round(H * OUT_SCALE); ctx.imageSmoothingQuality = 'high';
   await document.fonts.load('800 80px Cap');
   // build shot list: each line split across its shots by weight
   const list = [];
@@ -637,8 +708,10 @@ export async function run({ timings, shots, captionStyle = 'lime', perFrame, ove
     return { ...w, end };
   });
   window.shotList = list;
+  PACK = { hook: T.hook, endCard: T.endCard, duration: T.duration };
   window.renderAt = (time) => {
     for (const c of chars) { c.hide(); c.grey = 0; c.handGrey = [0, 0]; c.o.look = 0; c.headP.visible = true; }
+    for (const dg of dogs) dg.hide();
     for (const p of props) p.visible = false;
     sparkles.visible = false; fx.flash = 0; fx.dark = 0; fx.gray = 0; shake.amp = 0;
     let si = list.findIndex((s) => time >= s.start && time < s.end); if (si < 0) si = list.length - 1;
@@ -651,13 +724,25 @@ export async function run({ timings, shots, captionStyle = 'lime', perFrame, ove
     sky.position.copy(camera.position);
     sun.target.position.copy(camLook); sun.position.copy(camLook).add(sunOffset);
     renderer.render(scene, camera);
-    ctx.filter = fx.gray > 0 ? `grayscale(${fx.gray})` : 'none';
-    ctx.drawImage(renderer.domElement, 0, 0); ctx.filter = 'none';
+    const line = T.lines[s.line];
+    const grade = GRADES[line.grade] || '';
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.filter = (grade + (fx.gray > 0 ? ` grayscale(${fx.gray})` : '')).trim() || 'none';
+    const cw = words.find((x) => time >= x.start && time < x.end);
+    const zk = cw && cw.emph ? Math.max(0, 1 - (time - cw.start) / 0.7) : 0;
+    const zoom = 1 + 0.07 * Math.sin(Math.min(1, zk) * Math.PI / 2) ** 0.5 * (zk > 0 ? 1 : 0);
+    const ow = out.width, oh = out.height, dw = ow * zoom, dh = oh * zoom;
+    const whip = si > 0 && t < 0.14 ? 1 - t / 0.14 : 0;
+    if (whip > 0) { ctx.globalAlpha = 1; ctx.drawImage(renderer.domElement, (ow - dw) / 2, (oh - dh) / 2, dw, dh); for (const o of [-1, 1, -2, 2]) { ctx.globalAlpha = 0.22 * whip; ctx.drawImage(renderer.domElement, (ow - dw) / 2 + o * 70 * whip * OUT_SCALE, (oh - dh) / 2, dw, dh); } ctx.globalAlpha = 1; }
+    else ctx.drawImage(renderer.domElement, (ow - dw) / 2, (oh - dh) / 2, dw, dh);
+    ctx.filter = 'none';
+    ctx.setTransform(OUT_SCALE, 0, 0, OUT_SCALE, 0, 0);
     const vg = ctx.createRadialGradient(W / 2, H * 0.48, H * 0.32, W / 2, H * 0.5, H * 0.75);
     vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.32)'); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
     if (fx.dark > 0) { ctx.fillStyle = `rgba(0,0,0,${fx.dark})`; ctx.fillRect(0, 0, W, H); }
     if (fx.flash > 0) { ctx.fillStyle = `rgba(${fx.flashColor},${fx.flash})`; ctx.fillRect(0, 0, W, H); }
     overlay?.(ctx, time, s);
+    drawPack(ctx, time, s, line);
     const w = words.find((x) => time >= x.start && time < x.end);
     if (w) {
       const base = 84 * (w.emph ? 1.45 : FILLER.has(w.w.toLowerCase()) ? 0.82 : 1);
@@ -670,9 +755,9 @@ export async function run({ timings, shots, captionStyle = 'lime', perFrame, ove
       ctx.shadowColor = 'transparent'; ctx.fillStyle = captionStyle === 'lime' ? '#E8FF3A' : '#ffffff'; ctx.fillText(w.w, 0, 0);
       ctx.restore();
     }
-    const fadeOut = clamp01((time - (T.duration - 1.3)) / 1.0);
+    const fadeOut = clamp01((time - (T.duration - 0.5)) / 0.45);
     if (fadeOut > 0) { ctx.fillStyle = `rgba(0,0,0,${fadeOut})`; ctx.fillRect(0, 0, W, H); }
-    return out.toDataURL('image/jpeg', 0.92);
+    return out.toDataURL('image/jpeg', 0.97);
   };
   window.duration = T.duration;
   window.ready = true;

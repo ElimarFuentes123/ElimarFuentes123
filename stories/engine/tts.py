@@ -106,7 +106,7 @@ for i, ln in enumerate(S["lines"]):
     for tok, st in zip(toks, starts):
         clean = re.sub(r"[^\w'’:-]", "", tok)
         words.append({"w": clean, "start": round(t + st, 3), "line": i, "emph": tok.strip(".,?!").startswith("*")})
-    lines.append({"start": round(t, 3), "end": round(t + dur, 3), "shots": ln["shots"], "weights": ln.get("weights"), "sfx": ln.get("sfx", []), "rain": ln.get("rain", False)})
+    lines.append({"start": round(t, 3), "end": round(t + dur, 3), "shots": ln["shots"], "weights": ln.get("weights"), "sfx": ln.get("sfx", []), "rain": ln.get("rain", False), "grade": ln.get("grade"), "pop": ln.get("pop", [])})
     out.append(a)
     g = ln.get("pause", gap)
     out.append(np.zeros(int(SR * g), np.float32))
@@ -120,6 +120,6 @@ with wave.open("build/narration.wav", "wb") as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes(audio.astype(np.int16).tobytes())
 total = len(audio) / SR
-json.dump({"duration": round(total, 3), "musicSwitchLine": S.get("musicSwitchLine"), "music": S.get("music", {}), "lines": lines, "words": words}, open("build/timings.json", "w"), indent=1)
+json.dump({"duration": round(total, 3), "musicSwitchLine": S.get("musicSwitchLine"), "music": S.get("music", {}), "hook": S.get("hook"), "endCard": S.get("endCard"), "lines": lines, "words": words}, open("build/timings.json", "w"), indent=1)
 nw = len(words)
 print(f"duration {total:.1f}s, {nw} words, {nw / total * 60:.0f} wpm, whisper-aligned {aligned}/{len(lines)} lines")

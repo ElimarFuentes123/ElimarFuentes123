@@ -52,7 +52,7 @@ for idx, (li, raw) in enumerate(toks):
 for i, ln in enumerate(S["lines"]):
     ids = [k for k, (li, _) in enumerate(toks) if li == i]
     lines.append({"start": round(starts[ids[0]], 3), "end": round(ends[ids[-1]], 3), "shots": ln["shots"], "weights": ln.get("weights"),
-                  "sfx": ln.get("sfx", []), "rain": ln.get("rain", False)})
-json.dump({"duration": round(total + 0.4, 3), "musicSwitchLine": S.get("musicSwitchLine"), "music": S.get("music", {}), "lines": lines, "words": words},
+                  "sfx": ln.get("sfx", []), "rain": ln.get("rain", False), "grade": ln.get("grade"), "pop": ln.get("pop", [])})
+json.dump({"duration": round(total + 0.4, 3), "musicSwitchLine": S.get("musicSwitchLine"), "music": S.get("music", {}), "hook": S.get("hook"), "endCard": S.get("endCard"), "lines": lines, "words": words},
           open("build/timings.json", "w"), indent=1)
 print(f"duration {total:.1f}s, {len(words)} words, matched {matched}/{len(toks)} to the audio")
