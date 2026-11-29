@@ -1,0 +1,168 @@
+{
+ "_doc": "Shot list. Each shot starts at a narration line ('at': line index, or 'after' a line's end + offset). src times are seconds in the source clip. speed<1 = slow-mo. freeze=true holds the first frame. fit: cover (fill 9:16) or fitw (fit width over a blurred copy). crop is applied to the source first (w:h:x:y).",
+ "sources": {
+  "hook": {
+   "file": "build/clips/hook.mp4",
+   "crop": "576:512:0:256",
+   "fit": "fitw"
+  },
+  "r5": {
+   "file": "build/clips/r5.mp4",
+   "fit": "cover"
+  },
+  "r4": {
+   "file": "build/clips/r4.mp4",
+   "fit": "cover"
+  },
+  "r3": {
+   "file": "build/clips/r3.mp4",
+   "fit": "cover"
+  },
+  "r2": {
+   "file": "build/clips/r2.mp4",
+   "crop": "650:650:0:318",
+   "fit": "fitw"
+  },
+  "r1": {
+   "file": "build/clips/r1.mp4",
+   "fit": "cover"
+  },
+  "meme08": {
+   "file": "build/memes/meme08.mp4",
+   "crop": "720:948:0:166",
+   "fit": "fitw"
+  },
+  "meme13": {
+   "file": "build/memes/meme13.mp4",
+   "fit": "fitw"
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "src": "hook",
+   "from": 0.3
+  },
+  {
+   "at": 2,
+   "src": "r5",
+   "from": 36.4,
+   "freeze": true,
+   "intro": "r5"
+  },
+  {
+   "at": 3,
+   "src": "r5",
+   "from": 36.4
+  },
+  {
+   "at": 4,
+   "src": "r5",
+   "from": 41.0
+  },
+  {
+   "at": 5,
+   "src": "meme08",
+   "from": 5.35,
+   "meme": true
+  },
+  {
+   "at": 6,
+   "src": "r4",
+   "from": 0.0,
+   "freeze": true,
+   "intro": "r4"
+  },
+  {
+   "at": 7,
+   "src": "r4",
+   "from": 0.0
+  },
+  {
+   "at": 8,
+   "src": "r4",
+   "from": 9.6
+  },
+  {
+   "at": 9,
+   "src": "r3",
+   "from": 27.0,
+   "freeze": true,
+   "intro": "r3"
+  },
+  {
+   "at": 10,
+   "src": "r3",
+   "from": 22.0
+  },
+  {
+   "at": 12,
+   "src": "r3",
+   "from": 29.0
+  },
+  {
+   "at": 13,
+   "src": "r2",
+   "from": 0.8,
+   "freeze": true,
+   "intro": "r2"
+  },
+  {
+   "at": 14,
+   "src": "r2",
+   "from": 0.6
+  },
+  {
+   "at": 14,
+   "offset": 1.4,
+   "src": "r2",
+   "from": 2.0,
+   "speed": 0.5
+  },
+  {
+   "at": 15,
+   "offset": 2.6,
+   "src": "r2",
+   "from": 3.6
+  },
+  {
+   "at": 16,
+   "src": "r1",
+   "from": 2.0,
+   "freeze": true,
+   "intro": "r1"
+  },
+  {
+   "at": 17,
+   "src": "meme13",
+   "from": 0.9,
+   "meme": true
+  },
+  {
+   "at": 18,
+   "src": "r1",
+   "from": 6.4,
+   "offset": 0.6
+  },
+  {
+   "at": 19,
+   "offset": 0.0,
+   "src": "r1",
+   "from": 8.9,
+   "speed": 0.5
+  },
+  {
+   "at": 20,
+   "src": "r1",
+   "from": 10.0,
+   "freeze_end": true
+  }
+ ],
+ "extraSfx": [
+  {
+   "type": "clatter",
+   "line": 19,
+   "offset": 1.7
+  }
+ ]
+}
