@@ -63,7 +63,7 @@ US references, English titles and posting at US times. The country setting doesn
 2. youtube.com → profile icon → **Create a channel** → name `Critter Ranks`, handle `@critterranks`.
 3. **Verify your phone** at youtube.com/verify. This unlocks custom thumbnails and videos longer than 15 min.
 4. YouTube Studio → **Customization**:
-   - Branding: profile picture (800×800) and banner (2560×1440)
+   - Branding: `brand/profile_picture.png` (1080×1080) and `brand/youtube_banner.png` (2560×1440, text inside the safe area)
    - Basic info: description, handle, links
 5. YouTube Studio → **Settings**:
    - Channel → Basic info: country, keywords

@@ -1,0 +1,103 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Lucky;src:url(../../assets/fonts/LuckiestGuy.woff2)}
+@font-face{font-family:Lilita;src:url(../../assets/fonts/LilitaOne.woff2)}
+:root{--ink:#14112b;--gold:#ffc924;--S:#ff4d5e;--A:#ff9a3c;--B:#ffd93d;--C:#5ee07a;--D:#46b7ff}
+*{margin:0;box-sizing:border-box}
+body{background:#000}
+.card{position:relative;overflow:hidden;color:#fff;font-family:Lucky;
+  background:radial-gradient(circle at 50% 45%,#5b2bd6 0%,#3a1a9e 45%,#1c0b55 100%)}
+.rays{position:absolute;inset:-50%;background:repeating-conic-gradient(from 0deg,rgba(255,255,255,.07) 0 8deg,transparent 8deg 18deg)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.10) 3px,transparent 3.5px);background-size:46px 46px}
+.stroke{-webkit-text-stroke:var(--sw) var(--ink);paint-order:stroke fill;text-shadow:0 var(--sh) 0 var(--ink)}
+svg{display:block}
+
+#pfp{width:1080px;height:1080px}
+#pfp .coon{position:absolute;left:80px;top:120px;width:920px;height:920px}
+#pfp .badge{position:absolute;right:165px;bottom:175px;width:230px;height:230px;border-radius:50%;
+  background:var(--gold);border:12px solid var(--ink);display:flex;align-items:center;justify-content:center;
+  transform:rotate(12deg);font-size:120px;color:var(--ink);padding-top:22px;box-shadow:0 12px 0 var(--ink)}
+#pfp .name{position:absolute;left:0;right:0;bottom:118px;text-align:center;font-size:150px;line-height:1;
+  --sw:22px;--sh:12px;letter-spacing:2px}
+#pfp .name span{color:var(--gold)}
+
+#banner{width:2560px;height:1440px}
+#banner .tiers{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;opacity:.16}
+#banner .tiers div{flex:1}
+#banner .row{position:absolute;left:507px;width:1546px;top:509px;height:423px;display:flex;align-items:center}
+#banner .coon{width:420px;height:420px;flex:none;margin-left:10px}
+#banner .txt{flex:1;padding-left:28px}
+#banner .t{font-size:196px;line-height:.95;--sw:22px;--sh:14px;white-space:nowrap}
+#banner .t span{color:var(--gold)}
+#banner .chips{display:flex;gap:16px;margin-top:22px;align-items:center}
+#banner .chip{width:86px;height:86px;border-radius:18px;border:7px solid var(--ink);display:flex;align-items:center;
+  justify-content:center;font-size:58px;color:var(--ink);padding-top:10px;box-shadow:0 7px 0 var(--ink)}
+#banner .tag{font-family:Lilita;font-size:58px;margin-left:18px;--sw:10px;--sh:6px;white-space:nowrap}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="raccoon" viewBox="0 0 400 400">
+  <g stroke="#14112b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <!-- ears -->
+    <path d="M70 175 L82 70 Q90 50 112 62 L170 112 Z" fill="#8f96a3"/>
+    <path d="M330 175 L318 70 Q310 50 288 62 L230 112 Z" fill="#8f96a3"/>
+    <path d="M95 145 L102 88 L140 118 Z" fill="#3b3f4a" stroke="none"/>
+    <path d="M305 145 L298 88 L260 118 Z" fill="#3b3f4a" stroke="none"/>
+    <!-- head with cheek tufts -->
+    <path d="M200 105 C290 105 340 150 352 215 L392 240 L350 258 L372 290 L322 292 C300 330 255 350 200 350
+             C145 350 100 330 78 292 L28 290 L50 258 L8 240 L48 215 C60 150 110 105 200 105 Z" fill="#a8aebb"/>
+    <!-- forehead stripe -->
+    <path d="M200 110 Q186 140 192 182 L208 182 Q214 140 200 110 Z" fill="#3b3f4a" stroke="none"/>
+    <!-- white brows -->
+    <path d="M88 196 Q140 150 188 186" fill="none" stroke="#fff" stroke-width="20"/>
+    <path d="M312 196 Q260 150 212 186" fill="none" stroke="#fff" stroke-width="20"/>
+    <!-- bandit mask -->
+    <path d="M52 228 Q70 186 130 190 Q175 192 200 214 Q225 192 270 190 Q330 186 348 228
+             Q338 262 290 264 Q240 266 200 246 Q160 266 110 264 Q62 262 52 228 Z" fill="#23252d"/>
+    <!-- muzzle -->
+    <path d="M128 286 Q140 238 200 236 Q260 238 272 286 Q264 336 200 338 Q136 336 128 286 Z" fill="#fff"/>
+    <!-- eyes: sneaky side-eye -->
+    <ellipse cx="135" cy="226" rx="34" ry="27" fill="#fff"/>
+    <ellipse cx="265" cy="226" rx="34" ry="27" fill="#fff"/>
+    <path d="M100 216 Q135 204 170 214" fill="none" stroke="#23252d" stroke-width="12"/>
+    <path d="M230 214 Q265 204 300 216" fill="none" stroke="#23252d" stroke-width="12"/>
+  </g>
+  <circle cx="152" cy="231" r="15" fill="#14112b"/><circle cx="282" cy="231" r="15" fill="#14112b"/>
+  <circle cx="157" cy="226" r="5" fill="#fff"/><circle cx="287" cy="226" r="5" fill="#fff"/>
+  <g stroke="#14112b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <!-- nose + smirk -->
+    <path d="M178 262 Q200 252 222 262 Q218 280 200 284 Q182 280 178 262 Z" fill="#14112b"/>
+    <path d="M200 284 L200 298" fill="none"/>
+    <path d="M168 300 Q200 318 238 296" fill="none"/>
+    <path d="M236 290 L244 300" fill="none" stroke-width="7"/>
+    <!-- crown -->
+    <g transform="rotate(-10 200 70)">
+      <path d="M128 112 L118 28 L160 66 L200 12 L240 66 L282 28 L272 112 Z" fill="#ffc924"/>
+      <path d="M128 112 L272 112 L272 88 L128 88 Z" fill="#ffb000"/>
+      <circle cx="118" cy="28" r="11" fill="#ffc924"/><circle cx="200" cy="12" r="12" fill="#ffc924"/><circle cx="282" cy="28" r="11" fill="#ffc924"/>
+      <circle cx="200" cy="100" r="10" fill="#ff4d5e" stroke-width="6"/>
+      <circle cx="160" cy="100" r="7" fill="#46b7ff" stroke-width="5"/><circle cx="240" cy="100" r="7" fill="#5ee07a" stroke-width="5"/>
+    </g>
+  </g>
+</symbol></defs></svg>
+
+<div id="pfp" class="card"><div class="rays"></div><div class="dots"></div>
+  <svg class="coon" viewBox="0 0 400 400"><use href="#raccoon"/></svg>
+  <div class="badge">#1</div>
+</div>
+
+<div id="banner" class="card"><div class="rays"></div><div class="dots"></div>
+  <div class="tiers"><div style="background:var(--S)"></div><div style="background:var(--A)"></div><div style="background:var(--B)"></div><div style="background:var(--C)"></div><div style="background:var(--D)"></div></div>
+  <div class="row">
+    <svg class="coon" viewBox="0 0 400 400"><use href="#raccoon"/></svg>
+    <div class="txt">
+      <div class="t stroke">CRITTER <span>RANKS</span></div>
+      <div class="chips">
+        <div class="chip" style="background:var(--S)">S</div><div class="chip" style="background:var(--A)">A</div>
+        <div class="chip" style="background:var(--B)">B</div><div class="chip" style="background:var(--C)">C</div>
+        <div class="chip" style="background:var(--D)">D</div>
+        <div class="tag stroke">WE RANK ANIMALS. NO CHILL.</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>
