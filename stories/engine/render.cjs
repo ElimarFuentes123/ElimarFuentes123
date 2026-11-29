@@ -14,7 +14,8 @@ const server = http.createServer((req, res) => {
 });
 (async () => {
   await new Promise((r) => server.listen(0, '127.0.0.1', r));
-  const url = `http://127.0.0.1:${server.address().port}/stories/${episode}/index.html`;
+  const FMT = process.env.FMT === 'png' ? 'png' : 'jpg';
+  const url = `http://127.0.0.1:${server.address().port}/stories/${episode}/index.html?fmt=${FMT === 'png' ? 'png' : 'jpeg'}&hq=${process.env.HQ || ''}`;
   fs.mkdirSync(outDir, { recursive: true });
   const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   const open = async () => {
@@ -26,8 +27,8 @@ const server = http.createServer((req, res) => {
   };
   const first = await open();
   const dur = await first.evaluate(() => window.duration);
-  const jobs = only ? only.map((t, i) => ({ t, name: `t${String(t).replace('.', '_')}.jpg` }))
-    : Array.from({ length: Math.ceil(dur * fps) }, (_, i) => ({ t: i / fps, name: `${String(i).padStart(5, '0')}.jpg` }));
+  const jobs = only ? only.map((t, i) => ({ t, name: `t${String(t).replace('.', '_')}.${FMT}` }))
+    : Array.from({ length: Math.ceil(dur * fps) }, (_, i) => ({ t: i / fps, name: `${String(i).padStart(5, '0')}.${FMT}` }));
   const pages = [first, ...(await Promise.all(Array.from({ length: Math.min(workers, jobs.length) - 1 }, open)))];
   let next = 0, done = 0; const t0 = Date.now();
   await Promise.all(pages.map(async (page) => {

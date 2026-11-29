@@ -5,6 +5,7 @@ import * as THREE from 'three';
 export { THREE };
 
 export const W = 1080, H = 1920;
+const QS = new URLSearchParams(location.search); const FRAME_FMT = QS.get('fmt') === 'png' ? 'png' : 'jpeg'; const HQ = !!QS.get('hq');
 export const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 renderer.setPixelRatio(1);
 renderer.setSize(W, H, false);
@@ -243,7 +244,7 @@ const clouds = new THREE.Group(); sky.add(clouds);
     for (let k = 0; k < 5; k++) { const s = new THREE.Mesh(new THREE.SphereGeometry(30 + r() * 25, 12, 8), cm); s.position.set((k - 2) * 38, r() * 20, 0); g.add(s); } clouds.add(g); } }
 
 export const sun = new THREE.DirectionalLight('#fff4e0', 3.2);
-sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+sun.castShadow = true; sun.shadow.mapSize.set(HQ ? 4096 : 2048, HQ ? 4096 : 2048);
 Object.assign(sun.shadow.camera, { left: -32, right: 32, top: 32, bottom: -32, near: 1, far: 160 });
 sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.02;
 scene.add(sun, sun.target);
@@ -671,7 +672,7 @@ export async function run({ timings, shots, captionStyle = 'lime', perFrame, ove
     }
     const fadeOut = clamp01((time - (T.duration - 1.3)) / 1.0);
     if (fadeOut > 0) { ctx.fillStyle = `rgba(0,0,0,${fadeOut})`; ctx.fillRect(0, 0, W, H); }
-    return out.toDataURL('image/jpeg', 0.92);
+    return FRAME_FMT === 'png' ? out.toDataURL('image/png') : out.toDataURL('image/jpeg', 0.92);
   };
   window.duration = T.duration;
   window.ready = true;

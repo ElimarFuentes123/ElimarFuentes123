@@ -1,0 +1,24 @@
+{
+ "title": "In this world, when the player hits five stars, every cop in the city chases him",
+ "series": "NPC Nico (In This World) - episode 4",
+ "tts": {"engine": "kokoro", "voice": "am_liam", "speed": 1.1, "pitch": 0, "note": "user's chosen NPC Nico voice (Liam from their MP3)"},
+ "gap": 0.12,
+ "musicSwitchLine": 8,
+ "lines": [
+  { "text": "In this world, when the player hits *five stars*, every cop in the city goes after him.", "shots": ["hook_sirens", "five_stars"], "sfx": [["thunder", 0.0], ["whoosh", 0.5]], "pop": [[0.35, "★★★★★", "#ffd23b"]] },
+  { "text": "Helicopters. SWAT trucks. Even the mall cop.", "shots": ["helis", "swat", "mall_cop"], "sfx": [["whoosh", 0.05], ["whoosh", 0.4], ["laugh", 0.85]] },
+  { "text": "Except me. I'm Officer Nico. *Rookie*. Day one.", "shots": ["nico_cop_reveal"], "sfx": [["sparkle", 0.5]], "pop": [[0.55, "ROOKIE", "#5ff2ff"], [0.85, "DAY 1", "#ffffff"]] },
+  { "text": "My job? Guard a donut shop parking lot. Nobody *ever* comes here.", "shots": ["donut_lot", "nico_bored"] },
+  { "text": "Then my radio went off. Five stars. Headed my way.", "shots": ["radio", "map_ping"], "sfx": [["click", 0.05], ["heartbeat", 0.6]] },
+  { "text": "I grabbed my bike. My sergeant laughed. Rookie, you'll *never* catch him.", "shots": ["nico_bike", "sarge_laugh"], "sfx": [["laugh", 0.8]] },
+  { "text": "But I'd watched this guy run from cops *three hundred* times. And he always takes the same route.", "shots": ["replay_wall", "nico_smart"], "pop": [[0.3, "300 CHASES", "#ff3e9a"]] },
+  { "text": "Left at the diner. Right at the gas station. Straight through the car wash.", "shots": ["route_diner", "route_gas", "route_wash"], "sfx": [["whoosh", 0.1], ["whoosh", 0.45], ["whoosh", 0.8]] },
+  { "text": "So I didn't chase him. I waited at the car wash.", "shots": ["wait_wash"], "pause": 0.3 },
+  { "text": "And there he was. Covered in *soap*.", "shots": ["soapy_player"], "sfx": [["pop", 0.3], ["pop", 0.5], ["pop", 0.7]] },
+  { "text": "He looked at me. I looked at him. And I said.", "shots": ["standoff_a", "standoff_b"], "sfx": [["heartbeat", 0.3]], "pause": 0.45 },
+  { "text": "Nice car.", "shots": ["nice_car"], "pause": 0.35 },
+  { "text": "He laughed so hard, he forgot to *run*.", "shots": ["laugh"], "sfx": [["laugh", 0.3], ["click", 0.85]] },
+  { "text": "Stars, zero. Rookie, *one*.", "shots": ["stars_zero"], "sfx": [["cheer", 0.5]], "pop": [[0.7, "ROOKIE 1 - PLAYER 0", "#E8FF3A"]] },
+  { "text": "In this world, every cop chases the player. The smart one just *waits*. Follow, so you're here for the next chase.", "shots": ["end_wave", "follow_card"] }
+ ]
+}
