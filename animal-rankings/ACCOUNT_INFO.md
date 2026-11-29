@@ -76,3 +76,67 @@ US references, English titles and posting at US times. The country setting doesn
 - Start with 1 Short a day if you can, or at least 3–4 a week.
 - Monetization (YouTube Partner Program): 1,000 subscribers plus either 10M Shorts views in 90 days
   or 4,000 watch hours. Monthly 8+ min compilations of the Shorts help with watch hours.
+
+## Full settings checklist (YouTube Studio)
+
+### Settings → General
+- [ ] Default currency: **USD**
+
+### Settings → Channel → Basic info
+- [ ] Country of residence: your real country
+- [ ] Keywords: paste the keyword list above
+
+### Settings → Channel → Advanced settings
+- [ ] Audience: **No, set this channel as not made for kids**
+- [ ] Automatic chapters: ON
+- [ ] Advertisements, "Disable interest-based ads": leave **OFF** (personalized ads pay more)
+- [ ] Channel redirect: leave empty
+
+### Settings → Channel → Feature eligibility
+- [ ] **Intermediate features**: verify your phone (custom thumbnails, videos over 15 min)
+- [ ] **Advanced features**: verify with a short video selfie or ID, or wait about 2 months of clean channel history (clickable links in descriptions, more daily uploads)
+
+### Settings → Upload defaults → Basic info
+- [ ] Title: `Ranking animals by ___ 🐾 #shorts`
+- [ ] Description: the template above
+- [ ] Visibility: Public
+- [ ] Tags: the keyword list
+
+### Settings → Upload defaults → Advanced settings
+- [ ] License: Standard YouTube License
+- [ ] Category: **Pets & Animals**
+- [ ] Video language, and title & description language: **English**
+- [ ] Caption certification: None
+- [ ] Comments: **On**, with "Hold potentially inappropriate comments for review"
+- [ ] Sort by: Top
+- [ ] Show how many viewers like this video: ON
+- [ ] Allow embedding: ON · Publish to subscriptions feed: ON
+- [ ] Shorts remixing: **Allow video and audio remixing** (free promotion)
+- [ ] Altered or synthetic content: **No** (an AI narrator voice over real animal clips doesn't need the label; say Yes only if a video shows realistic fake people or events)
+
+### Settings → Community → Automated filters
+- [ ] Blocked words: `free robux, giveaway, telegram, whatsapp, crypto, sub4sub`
+- [ ] Block links: ON (stops spam bots)
+
+### Settings → Permissions
+- [ ] Don't add anyone you don't fully trust
+
+### Customization
+- [ ] Layout: Featured sections → add **Shorts** and **Popular videos**
+- [ ] Branding: profile picture and banner from `brand/`
+- [ ] Basic info: name, handle, description, contact email (use the channel's Gmail)
+
+### Google account (myaccount.google.com → Security)
+- [ ] **2-Step Verification**: ON
+- [ ] Recovery phone and recovery email added
+- [ ] Never sign in through "free subscribers" or "channel review" sites, which steal channels
+
+### Earn tab (monetization)
+- [ ] Tap **Get notified** so YouTube emails you when you qualify
+- [ ] When you qualify: accept the YPP terms, link or create **AdSense** with your real name and address, and turn on **Shorts Feed ads**
+
+### Every upload (phone app or Studio)
+- [ ] Audience: "No, it's not made for kids"
+- [ ] Title has `#shorts`; description has the clip credits
+- [ ] Altered content: No
+- [ ] Wait for **Checks → Copyright** to finish before publishing. If a claim shows up, swap that clip.
