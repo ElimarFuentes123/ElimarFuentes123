@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta charset="utf-8">
-<title>Alas Tres brand</title>
+<title>Folklore at 3AM brand</title>
 <style>
   @font-face { font-family: Osw; src: url(/node_modules/@fontsource/oswald/files/oswald-latin-700-normal.woff2); font-weight: 700; }
   @font-face { font-family: Osw; src: url(/node_modules/@fontsource/oswald/files/oswald-latin-600-normal.woff2); font-weight: 600; }
@@ -11,7 +11,7 @@
 </head>
 <body>
 <script>
-// ALAS TRES brand art: night barrio, balete silhouette, kapre-style glowing eyes, 3:00 AM.
+// FOLKLORE AT 3AM brand art: night landscapes from around the world, glowing eyes, 3AM.
 const RED = '#ff2b2b', YEL = '#ffd23a';
 function rng(seed) { return () => { seed |= 0; seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return [c, c.getContext('2d')]; };
@@ -69,46 +69,60 @@ function fog(g, w, h, y, amount = 0.35) {
   g.fillStyle = gr; g.fillRect(0, y - h * 0.15, w, h * 0.2);
 }
 function flies(g, w, h, n, seed = 3) { const r = rng(seed); for (let i = 0; i < n; i++) { const x = r() * w, y = h * (0.45 + r() * 0.5), s = 2 + r() * 4; const gl = g.createRadialGradient(x, y, 0, x, y, s * 3); gl.addColorStop(0, 'rgba(220,255,140,0.9)'); gl.addColorStop(1, 'rgba(220,255,140,0)'); g.fillStyle = gl; g.beginPath(); g.arc(x, y, s * 3, 0, 7); g.fill(); } }
-function title(g, x, y, size, align = 'center') {
-  g.textAlign = align; g.textBaseline = 'alphabetic'; g.font = `700 ${size}px Osw`; g.lineJoin = 'round';
-  g.shadowColor = 'rgba(0,0,0,0.8)'; g.shadowBlur = size * 0.25; g.fillStyle = '#ffffff'; g.fillText('ALAS', x - (align === 'center' ? g.measureText(' TRES').width / 2 : 0), y);
-  const wA = g.measureText('ALAS ').width; g.fillStyle = RED; g.fillText('TRES', x + (align === 'center' ? g.measureText('ALAS').width / 2 + size * 0.06 : wA), y); g.shadowBlur = 0;
+function title(g, x, y, size) { // "FOLKLORE AT 3AM", with 3AM in red
+  g.textBaseline = 'alphabetic'; g.font = `700 ${size}px Osw`; g.textAlign = 'left';
+  const a = 'FOLKLORE AT ', b = '3AM', wa = g.measureText(a).width, wb = g.measureText(b).width, x0 = x - (wa + wb) / 2;
+  g.shadowColor = 'rgba(0,0,0,0.85)'; g.shadowBlur = size * 0.25;
+  g.fillStyle = '#ffffff'; g.fillText(a, x0, y); g.fillStyle = RED; g.fillText(b, x0 + wa, y); g.shadowBlur = 0;
 }
 function pill(g, x, y, text, size, bg = RED) {
   g.font = `700 ${size}px Osw`; g.textAlign = 'left'; const w = g.measureText(text).width + size * 1.0;
   g.fillStyle = bg; g.beginPath(); g.roundRect(x - w / 2, y, w, size * 1.5, size * 0.25); g.fill();
   g.fillStyle = '#fff'; g.textBaseline = 'middle'; g.fillText(text, x - w / 2 + size * 0.5, y + size * 0.78);
 }
+function pine(g, x, y, s) { g.fillStyle = '#04060c'; g.fillRect(x - s * 0.06, y - s * 0.5, s * 0.12, s * 0.5); for (let i = 0; i < 4; i++) { const w = s * (0.55 - i * 0.11), yy = y - s * (0.3 + i * 0.45); g.beginPath(); g.moveTo(x - w, yy); g.lineTo(x, yy - s * 0.75); g.lineTo(x + w, yy); g.fill(); } }
+function torii(g, x, y, s) {
+  g.fillStyle = '#04060c'; for (const d of [-0.62, 0.62]) g.fillRect(x + d * s - s * 0.06, y - s * 1.25, s * 0.12, s * 1.25);
+  g.beginPath(); g.moveTo(x - s * 1.0, y - s * 1.32); g.quadraticCurveTo(x, y - s * 1.2, x + s * 1.0, y - s * 1.32); g.lineTo(x + s * 0.92, y - s * 1.45); g.quadraticCurveTo(x, y - s * 1.33, x - s * 0.92, y - s * 1.45); g.fill();
+  g.fillRect(x - s * 0.8, y - s * 1.08, s * 1.6, s * 0.08);
+}
+function cabin(g, x, y, s, lit = true) {
+  g.fillStyle = '#04060c'; g.fillRect(x - s, y - s * 0.9, s * 2, s * 0.9); g.beginPath(); g.moveTo(x - s * 1.2, y - s * 0.85); g.lineTo(x, y - s * 1.7); g.lineTo(x + s * 1.2, y - s * 0.85); g.fill(); g.fillRect(x + s * 0.5, y - s * 1.75, s * 0.25, s * 0.6);
+  if (lit) { g.fillStyle = '#ffb054'; g.fillRect(x - s * 0.6, y - s * 0.65, s * 0.4, s * 0.32); const gl = g.createRadialGradient(x - s * 0.4, y - s * 0.5, 0, x - s * 0.4, y - s * 0.5, s * 1.2); gl.addColorStop(0, 'rgba(255,160,70,0.3)'); gl.addColorStop(1, 'rgba(255,160,70,0)'); g.fillStyle = gl; g.beginPath(); g.arc(x - s * 0.4, y - s * 0.5, s * 1.2, 0, 7); g.fill(); }
+}
+function jungle(g, x, y, s, seed = 2) { const r = rng(seed); g.fillStyle = '#04060c'; for (let i = 0; i < 14; i++) { g.beginPath(); g.ellipse(x + (r() - 0.5) * s * 3, y - s * (0.3 + r() * 1.1), s * (0.35 + r() * 0.4), s * (0.25 + r() * 0.3), r(), 0, 7); g.fill(); } }
 
 window.renderProfile = () => {
-  const [c, g] = mk(1080, 1080); sky(g, 1080, 1080); moon(g, 760, 260, 95);
-  g.fillStyle = '#060912'; g.fillRect(0, 900, 1080, 180);
-  balete(g, 540, 930, 150);
-  eyes(g, 540, 560, 42); ember(g, 600, 650, 14);
-  fog(g, 1080, 1080, 930, 0.45); flies(g, 1080, 1080, 16, 9);
-  // clock stamp — reads as "3 AM" even in a tiny circle
-  g.font = '700 140px Osw'; g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.shadowColor = 'rgba(0,0,0,0.9)'; g.shadowBlur = 30;
-  g.fillStyle = '#fff'; g.fillText('3:00', 540, 955); g.shadowBlur = 0;
+  const [c, g] = mk(1080, 1080); sky(g, 1080, 1080); moon(g, 790, 250, 90);
+  g.fillStyle = '#060912'; g.fillRect(0, 880, 1080, 200);
+  pine(g, 150, 900, 420); pine(g, 950, 900, 380); pine(g, 70, 900, 260); pine(g, 1030, 900, 240);
+  balete(g, 540, 900, 120, 21);
+  eyes(g, 540, 600, 40);
+  fog(g, 1080, 1080, 900, 0.5); flies(g, 1080, 1080, 14, 9);
+  g.font = '700 190px Osw'; g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.shadowColor = 'rgba(0,0,0,0.95)'; g.shadowBlur = 36;
+  g.textAlign = 'left'; const w3 = g.measureText('3').width, wam = g.measureText('AM').width, gap = 14, x0 = 540 - (w3 + gap + wam) / 2;
+  g.fillStyle = '#fff'; g.fillText('3', x0, 960); g.fillStyle = RED; g.fillText('AM', x0 + w3 + gap, 960); g.shadowBlur = 0;
   return c.toDataURL('image/png');
 };
-window.renderBanner = (frameSrc) => load(frameSrc).then((img) => {
-  const W = 2560, H = 1440, [c, g] = mk(W, H); sky(g, W, H); moon(g, 640, 430, 70);
+window.renderBanner = () => {
+  const W = 2560, H = 1440, [c, g] = mk(W, H); sky(g, W, H); moon(g, 1280, 330, 64);
   g.fillStyle = '#060912'; g.fillRect(0, 1060, W, 380);
-  for (const [x, s, lit] of [[260, 70, true], [620, 55, false], [2250, 75, true], [1880, 50, true]]) kubo(g, x, 1065, s, lit);
-  palm(g, 420, 1065, 130); palm(g, 2420, 1065, 120); palm(g, 760, 1065, 100);
-  balete(g, 2080, 1070, 95, 11); eyes(g, 2080, 800, 22); ember(g, 2115, 850, 9);
+  // a night walk around the world, left to right: Japan · Europe/US woods · Philippines · Brazil
+  torii(g, 330, 1065, 150); pine(g, 120, 1065, 200); pine(g, 560, 1065, 170);
+  cabin(g, 820, 1065, 60, true); pine(g, 700, 1065, 230); pine(g, 960, 1065, 190);
+  kubo(g, 1760, 1065, 60, true); palm(g, 1900, 1065, 120); palm(g, 1620, 1065, 100);
+  jungle(g, 2400, 1065, 160, 4); balete(g, 2180, 1070, 80, 11); eyes(g, 2180, 840, 18);
   fog(g, W, H, 1070, 0.5); flies(g, W, H, 40, 5);
-  // safe area 1546x423 centered: x 507..2053, y 508..931
-  g.fillStyle = 'rgba(0,0,0,0.35)'; const grd = g.createLinearGradient(0, 500, 0, 940); grd.addColorStop(0, 'rgba(0,0,0,0)'); grd.addColorStop(0.5, 'rgba(0,0,0,0.45)'); grd.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = grd; g.fillRect(0, 500, W, 440);
-  pill(g, 1280, 540, 'FILIPINO FOLKLORE · HORROR STORIES', 34);
-  title(g, 1280, 790, 210);
-  g.font = '600 46px Osw'; g.textAlign = 'center'; g.fillStyle = '#c9d0e6'; g.fillText('Mga kwento ng lola, alas tres ng madaling araw.  New story every week.', 1280, 880);
+  const grd = g.createLinearGradient(0, 500, 0, 940); grd.addColorStop(0, 'rgba(0,0,0,0)'); grd.addColorStop(0.5, 'rgba(0,0,0,0.5)'); grd.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = grd; g.fillRect(0, 500, W, 440);
+  pill(g, 1280, 535, 'SCARY LEGENDS FROM EVERY COUNTRY', 34);
+  title(g, 1280, 785, 190);
+  g.font = '600 46px Osw'; g.textAlign = 'center'; g.fillStyle = '#c9d0e6'; g.fillText('In Brazil…  In Japan…  In Mexico…  In the Philippines…   New story every week.', 1280, 880);
   return c.toDataURL('image/png');
-});
+};
 window.renderCover = (frameSrc) => load(frameSrc).then((img) => {
   const [c, g] = mk(1080, 1920); g.drawImage(img, 0, 0, 1080, 1920);
   const gr = g.createLinearGradient(0, 0, 0, 760); gr.addColorStop(0, 'rgba(0,0,0,0.85)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gr; g.fillRect(0, 0, 1080, 760);
-  pill(g, 540, 150, 'ALAS TRES · EPISODE 1 · PART 1 OF 2', 34);
+  pill(g, 540, 150, 'IN THE PHILIPPINES · PART 1 OF 2', 34);
   g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.lineJoin = 'round'; g.font = '700 150px Osw';
   g.lineWidth = 16; g.strokeStyle = 'rgba(0,0,0,0.9)'; g.strokeText('KAPRE', 540, 400); g.fillStyle = RED; g.fillText('KAPRE', 540, 400);
   g.font = '700 70px Osw'; for (const [t, y, col] of [['IF YOU SMELL SMOKE', 500, '#fff'], ["DON'T LOOK UP", 585, YEL]]) { g.lineWidth = 10; g.strokeText(t, 540, y); g.fillStyle = col; g.fillText(t, 540, y); }

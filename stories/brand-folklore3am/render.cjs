@@ -1,5 +1,5 @@
-// Renders brand/alastres/{profile_picture,youtube_banner,kapre_cover}.png
-// Usage: node stories/brand-alastres/render.cjs  (needs stories/kapre/build/timings.json)
+// Renders brand/folklore3am/{profile_picture,youtube_banner,kapre_cover}.png
+// Usage: node stories/brand-folklore3am/render.cjs  (needs stories/kapre/build/timings.json)
 const { chromium } = require('playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '../..');
@@ -17,8 +17,8 @@ const server = http.createServer((req, res) => {
   await ep.goto(`${base}/stories/kapre/index.html?clean`); await ep.waitForFunction('window.ready === true', null, { timeout: 120000 });
   const frame = await ep.evaluate((t) => window.renderAt(t), +(process.argv[2] || 10.37));
   const page = await browser.newPage(); page.on('pageerror', (e) => console.error('pageerror', e.message));
-  await page.goto(`${base}/stories/brand-alastres/index.html`); await page.waitForFunction('window.ready === true', null, { timeout: 60000 });
-  const out = path.join(ROOT, 'brand/alastres'); fs.mkdirSync(out, { recursive: true });
+  await page.goto(`${base}/stories/brand-folklore3am/index.html`); await page.waitForFunction('window.ready === true', null, { timeout: 60000 });
+  const out = path.join(ROOT, 'brand/folklore3am'); fs.mkdirSync(out, { recursive: true });
   for (const [fn, name] of [['renderProfile', 'profile_picture.png'], ['renderBanner', 'youtube_banner.png'], ['renderCover', 'kapre_cover.png']]) {
     const data = await page.evaluate(([f, src]) => window[f](src), [fn, frame]);
     fs.writeFileSync(path.join(out, name), Buffer.from(data.split(',')[1], 'base64')); console.log('wrote', name);

@@ -1,0 +1,85 @@
+# FOLKLORE AT 3AM: YouTube channel kit
+
+Scary legends from every country, told like a true story.
+Every video starts with a rule: *"In Brazil, if you hear whistling in the forest at night… don't whistle back."*
+Main audience: United States (Tier 1), then the rest of the world. YouTube only (no TikTok for now).
+Replaces the old ALAS TRES kit.
+
+## Name
+| | |
+|---|---|
+| Channel name | **FOLKLORE AT 3AM** |
+| Handle | **@folkloreat3am** |
+
+On 2026-11-29 `@folkloreat3am` showed no channel on YouTube, but it might be taken by the time you sign up.
+If it's taken, try these backups in order: `@3am.folklore` → `@threeamfolklore` → `@3amworldfolklore`
+(`@3amfolklore`, `@3amlegends` and `@nightrules` are already taken.)
+
+## Images (this folder)
+| File | Where it goes |
+|---|---|
+| `profile_picture.png` (1080×1080) | Channel picture: a dark forest, glowing eyes, and "3AM". It still reads when cropped to a small circle. |
+| `youtube_banner.png` (2560×1440) | Channel banner: a night walk around the world (Japanese torii gate, woods and a cabin, a Filipino nipa hut, a jungle with eyes in the tree) and "FOLKLORE AT 3AM". The title sits in the area that shows on phone, PC and TV. |
+| `kapre_cover.png` (1080×1920) | Thumbnail / cover for the first Short (Kapre Part 1). |
+
+## Channel description (Customization → Profile → Description)
+```
+Every country has a rule you don't break after dark.
+
+In Brazil, you don't whistle back at the forest.
+In Japan, you don't look at the tall woman behind the hedge.
+In the Philippines, you don't look up when you smell cigar smoke under a big tree.
+
+FOLKLORE AT 3AM tells animated horror stories from legends around the world,
+each one told like it really happened to someone's family.
+
+🆕 New story every week
+💬 Comment the legend from YOUR country, and it might be the next episode.
+```
+
+## Settings (YouTube Studio → Settings)
+- **Channel → Basic info → Country:** pick the country you **actually live in** (the Philippines). YouTube and AdSense need your real country for monetization and payments. It does **not** limit who watches you: US viewers come from the English language, titles and tags.
+- **Channel → Basic info → Keywords:**
+  `scary stories, folklore, urban legends, horror stories, creepy legends, world folklore, animated horror, true scary stories, horror shorts, scary legends from around the world`
+- **Upload defaults → Basic info:** Video language **English**, Title and description language **English**.
+- **Upload defaults → Advanced:** Category **Film & Animation**. Captions certification: none.
+- **Channel → Advanced settings → Audience:** "No, set this channel as not made for kids." These are horror stories.
+- **Upload defaults → "Altered or synthetic content": Yes.** The narrator is an AI copy (clone) of a real person's voice. The label doesn't hurt views, and leaving it off can get videos taken down.
+
+## First Short: Kapre Part 1
+File: `renders/kapre_tiktok.mp4` · Thumbnail: `kapre_cover.png`
+
+**Title** (keep the hook in the first 40 characters):
+```
+If you smell cigar smoke under a big tree at night, DON'T look up 🌳 #shorts
+```
+**Description:**
+```
+In the Philippines, there's a rule: if you smell cigar smoke under a giant balete tree at night… don't look up. 🚬
+My big brother laughed at that rule. 21 years later, he called me at 3:07 A.M.
+
+Part 2 drops next. Subscribe so you don't miss it 👁️
+What's the scariest legend from YOUR country? 👇
+
+#scarystories #folklore #kapre #horrorstories #urbanlegends #shorts
+```
+**Tags:** `kapre, philippine folklore, scary stories, horror shorts, urban legends, cigar smoke legend, balete tree, creepy stories`
+**Pinned comment:**
+```
+Which country should we go to next? 🇧🇷 Brazil, 🇯🇵 Japan, 🇲🇽 Mexico or 🏴 Scotland? 👇
+```
+
+## Posting plan (US audience)
+- **Time:** 12–3 PM or 6–9 PM **US Eastern** = **1–4 AM or 7–10 AM Philippine time**. Use YouTube's **Schedule** option so you don't have to stay up.
+- **How often:** 3–4 Shorts a week. Part 2 comes 1–2 days after Part 1.
+- **Later:** once you have 8–10 episodes, a monthly **long video (8+ min)** that stitches them together. Long videos earn much more per view from US ads than Shorts.
+- **Monetization goal (YouTube Partner Program):** 1,000 subscribers plus either 10M Shorts views in 90 days or 4,000 watch hours in 12 months.
+
+## Steps (≈5 minutes)
+1. Use a new Gmail just for this channel (e.g. `folkloreat3am@gmail.com`) and sign in to YouTube with it.
+   If you already made the ALAS TRES channel, just rename it: YouTube Studio → Customization → Profile → change **Name** and **Handle** (YouTube allows a handle change a couple of times every 14 days).
+2. Profile picture → **Create a channel** → Name `FOLKLORE AT 3AM`, handle `@folkloreat3am`.
+3. YouTube Studio → **Customization**:
+   - Profile → Picture `profile_picture.png`, Banner `youtube_banner.png`, Description (above)
+4. **Settings** → Channel, Upload defaults and Advanced, as listed above.
+5. Verify your phone at **youtube.com/verify**. It unlocks custom thumbnails and videos longer than 15 minutes.
