@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(../../assets/fonts/Anton.ttf)}
+*{margin:0;box-sizing:border-box}
+body{background:#000}
+.card{position:relative;overflow:hidden;color:#fff;font-family:Anton;
+  background:linear-gradient(180deg,#1b0a3a 0%,#4a1460 30%,#d8336f 58%,#ff8a3d 74%,#ffc95c 82%,#1b0a3a 82.2%,#0b0620 100%)}
+.sun{position:absolute;border-radius:50%;background:linear-gradient(180deg,#ffe07a,#ff6a3d 60%,#e8245e);
+  -webkit-mask:repeating-linear-gradient(180deg,#000 0 26px,transparent 26px 34px);mask:repeating-linear-gradient(180deg,#000 0 26px,transparent 26px 34px)}
+.grid{position:absolute;left:0;right:0;bottom:0;height:18%;
+  background:linear-gradient(90deg,rgba(0,240,255,.35) 2px,transparent 2px) 0 0/80px 100%,linear-gradient(0deg,rgba(0,240,255,.35) 2px,transparent 2px) 0 0/100% 40px;
+  transform:perspective(400px) rotateX(55deg);transform-origin:bottom}
+.palm{position:absolute;bottom:17%;fill:#12061f}
+.title{position:relative;z-index:3;text-align:center;line-height:.86;text-shadow:0 0 30px rgba(255,60,140,.8),0 8px 0 #12061f}
+.title .vc{color:#fff}
+.title .files{color:#00f0ff;text-shadow:0 0 30px #00f0ff,0 8px 0 #12061f}
+.stamp{position:absolute;z-index:4;border:10px solid #ff2d6f;color:#ff2d6f;padding:6px 26px;transform:rotate(-12deg);
+  letter-spacing:8px;background:rgba(10,4,25,.55);text-shadow:none}
+.lens{position:absolute;z-index:2;border-radius:50%;border:28px solid #00f0ff;box-shadow:0 0 40px #00f0ff,inset 0 0 40px rgba(0,240,255,.5)}
+.handle{position:absolute;z-index:4;background:#00f0ff;border-radius:20px}
+#pfp{width:1080px;height:1080px;display:flex;align-items:center;justify-content:center}
+#banner{width:2560px;height:1440px;display:flex;align-items:center;justify-content:center;flex-direction:column}
+#banner .tag{position:relative;z-index:3;font-size:56px;letter-spacing:14px;color:#fff;margin-top:26px;
+  background:rgba(11,6,32,.75);padding:10px 34px;border-left:10px solid #00f0ff}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="palmS" viewBox="0 0 200 400"><path d="M100 400 C96 300 92 200 104 120 L112 120 C102 200 108 300 112 400Z"/>
+<path d="M108 120 C60 80 20 90 0 130 C40 100 70 105 106 125Z M108 120 C150 70 190 80 200 120 C165 95 140 100 110 126Z M106 118 C90 60 60 30 20 30 C60 50 85 80 104 124Z M110 118 C130 60 160 35 195 40 C155 60 135 85 112 124Z M107 118 C105 70 110 30 120 0 C122 40 118 80 111 122Z"/></symbol>
+</defs></svg>
+
+<div id="pfp" class="card">
+  <div class="sun" style="width:620px;height:620px;left:230px;top:190px"></div>
+  <svg class="palm" style="left:-30px;width:300px;height:600px"><use href="#palmS"/></svg>
+  <svg class="palm" style="right:-40px;width:260px;height:520px;transform:scaleX(-1)"><use href="#palmS"/></svg>
+  <div class="grid"></div>
+  <div class="lens" style="width:640px;height:640px;left:220px;top:170px"></div>
+  <div class="handle" style="width:70px;height:300px;left:800px;top:720px;transform:rotate(-45deg)"></div>
+  <div class="title" style="font-size:330px"><div class="vc">VC</div><div class="files" style="font-size:150px;letter-spacing:10px">FILES</div></div>
+</div>
+
+<div id="banner" class="card">
+  <div class="sun" style="width:900px;height:900px;left:830px;top:230px"></div>
+  <svg class="palm" style="left:420px;width:360px;height:720px"><use href="#palmS"/></svg>
+  <svg class="palm" style="left:180px;width:260px;height:520px"><use href="#palmS"/></svg>
+  <svg class="palm" style="right:400px;width:360px;height:720px;transform:scaleX(-1)"><use href="#palmS"/></svg>
+  <svg class="palm" style="right:170px;width:260px;height:520px;transform:scaleX(-1)"><use href="#palmS"/></svg>
+  <div class="grid"></div>
+  <div class="title" style="font-size:230px;letter-spacing:6px"><span class="vc">VICE CITY </span><span class="files">FILES</span></div>
+  <div class="tag">GTA 6 SECRETS · DETAILS · THEORIES</div>
+  <div class="stamp" style="font-size:64px;right:560px;top:420px">CLASSIFIED</div>
+</div>
+</body></html>
