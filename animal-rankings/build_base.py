@@ -46,7 +46,7 @@ with open("build/shots/list.txt", "w") as f:
 subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", "build/shots/list.txt",
                 "-c:v", "libx264", "-preset", "slow", "-crf", "12", "-r", str(FPS), "-pix_fmt", "yuv420p", "build/base.mp4"], check=True)
 S = json.load(open("script.json"))
-json.dump({"fps": FPS, "total": total, "title": S["title"], "topic": S["topic"], "ranks": S["ranks"],
+json.dump({"fps": FPS, "total": total, "title": S["title"], "topic": S["topic"], "ranks": S["ranks"], "tierLabel": S.get("tierLabel", "TIER"), "accent": S.get("accent", "#ffc924"), "emojis": S.get("emojis", {}), "hookSticker": S.get("hookSticker"), "shakeWords": S.get("shakeWords", ["louder", "hostage", "heist"]),
            "lines": L, "words": T["words"], "extraSfx": [dict(e, at=round(L[e["line"]]["start"] + e.get("offset", 0), 3)) if "line" in e else e for e in E.get("extraSfx", [])],
            "shots": [{k: s.get(k) for k in ("src", "start", "end", "intro", "meme", "speed", "freeze")} for s in shots]},
           open("build/timeline.json", "w"), indent=1)

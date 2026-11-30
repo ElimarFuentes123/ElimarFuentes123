@@ -2,36 +2,151 @@
  "title": "Ranking animals by how dramatic they are 🎭 #shorts",
  "topic": "HOW DRAMATIC THEY ARE",
  "tierLabel": "DRAMA TIER",
- "tts": {"engine": "piper", "voice": "en_US-ryan-high", "length_scale": 0.88},
+ "tts": {
+  "engine": "piper",
+  "voice": "en_US-ryan-high",
+  "length_scale": 0.88
+ },
  "gap": 0.12,
  "lines": [
-  {"seg": "hook", "text": "Ranking animals by how *dramatic* they are."},
-  {"seg": "hook", "text": "And number one deserves an *Oscar*."},
-  {"seg": "r5", "text": "At number five, it's the *chihuahua*."},
-  {"seg": "r5", "text": "He's shaking like he just got a letter from the *IRS*."},
-  {"seg": "r5", "text": "Nothing happened. It's seventy *degrees* outside."},
-  {"seg": "r4", "text": "At number four, it's the *peacock*."},
-  {"seg": "r4", "text": "He screams at four in the morning, then shows off like it's a *Vegas* show."},
-  {"seg": "r4", "text": "Sir, it's *Tuesday*."},
-  {"seg": "r3", "text": "At number three, it's the *possum*."},
-  {"seg": "r3", "text": "One loud noise, and he's *dead*. Tongue out. Full *funeral*."},
-  {"seg": "r3", "text": "Then he gets up like nothing *happened*."},
-  {"seg": "r2", "text": "At number two, it's the *goat*."},
-  {"seg": "r2", "text": "He screams like he just saw his credit card *bill*."},
-  {"seg": "r2", "text": "Every single *time*."},
-  {"seg": "r1", "text": "And number one."},
-  {"seg": "r1", "text": "It's the *husky*!"},
-  {"seg": "r1", "text": "Ask him to take a bath, and he argues like it's a *reality* show."},
-  {"seg": "r1", "text": "He's not mad. He just needs you to *know* he's mad."},
-  {"seg": "outro", "text": "Who's the most dramatic pet you know? Comment below."}
+  {
+   "seg": "hook",
+   "text": "Ranking animals by how *dramatic* they are."
+  },
+  {
+   "seg": "hook",
+   "text": "And number one deserves an *Oscar*."
+  },
+  {
+   "seg": "r5",
+   "text": "At number five, it's the *chihuahua*."
+  },
+  {
+   "seg": "r5",
+   "text": "He weighs eight pounds and acts like he runs the *HOA*."
+  },
+  {
+   "seg": "r5",
+   "text": "Touch his bone? You're getting *sued*."
+  },
+  {
+   "seg": "r4",
+   "text": "At number four, it's the *peacock*."
+  },
+  {
+   "seg": "r4",
+   "text": "He screams at four in the morning like somebody owes him *money*."
+  },
+  {
+   "seg": "r4",
+   "text": "Sir, it's *Tuesday*.",
+   "meme": "awkward"
+  },
+  {
+   "seg": "r3",
+   "text": "At number three, it's the *possum*."
+  },
+  {
+   "seg": "r3",
+   "text": "He saw his own *reflection*, and *died*.",
+   "meme": "what"
+  },
+  {
+   "seg": "r3",
+   "text": "His tongue is out. Full *funeral*. Sir, that was *you*."
+  },
+  {
+   "seg": "r2",
+   "text": "At number two, it's the *goat*."
+  },
+  {
+   "seg": "r2",
+   "text": "He screams like he just saw his credit card *bill*."
+  },
+  {
+   "seg": "r2",
+   "text": "Every single *time*."
+  },
+  {
+   "seg": "r1",
+   "text": "And number one."
+  },
+  {
+   "seg": "r1",
+   "text": "It's the *husky*!"
+  },
+  {
+   "seg": "r1",
+   "text": "Ask him to take a bath, and he argues like it's a *reality* show."
+  },
+  {
+   "seg": "r1",
+   "text": "He's not mad. He just needs you to *know* he's mad."
+  },
+  {
+   "seg": "outro",
+   "text": "Who's the most dramatic pet you know? Comment below."
+  }
  ],
- "emojis": {"dramatic": "🎭", "oscar": "🏆", "irs": "📄", "degrees": "☀️", "vegas": "🎰", "tuesday": "📅",
-            "dead": "💀", "funeral": "⚰️", "happened": "🙂", "bill": "💳", "time": "😱", "reality": "📺", "know": "😤"},
+ "emojis": {
+  "dramatic": "🎭",
+  "oscar": "🏆",
+  "hoa": "🏡",
+  "money": "💸",
+  "tuesday": "📅",
+  "reflection": "🪞",
+  "died": "💀",
+  "funeral": "⚰️",
+  "you": "🫵",
+  "bill": "💳",
+  "time": "😱",
+  "reality": "📺",
+  "know": "😤",
+  "sued": "⚖️"
+ },
  "ranks": {
-  "r5": {"n": 5, "animal": "CHIHUAHUA", "emoji": "🐕", "tier": "D", "verdict": "SHAKING FOR NO REASON"},
-  "r4": {"n": 4, "animal": "PEACOCK", "emoji": "🦚", "tier": "C", "verdict": "4 AM CONCERT"},
-  "r3": {"n": 3, "animal": "POSSUM", "emoji": "💀", "tier": "B", "verdict": "FAKE FUNERAL"},
-  "r2": {"n": 2, "animal": "GOAT", "emoji": "🐐", "tier": "A", "verdict": "SCREAMS AT BILLS"},
-  "r1": {"n": 1, "animal": "HUSKY", "emoji": "🐺", "tier": "S", "verdict": "OSCAR WINNER"}
- }
+  "r5": {
+   "n": 5,
+   "animal": "CHIHUAHUA",
+   "emoji": "🐕",
+   "tier": "D",
+   "verdict": "8 LBS OF ATTITUDE"
+  },
+  "r4": {
+   "n": 4,
+   "animal": "PEACOCK",
+   "emoji": "🦚",
+   "tier": "C",
+   "verdict": "4 AM CONCERT"
+  },
+  "r3": {
+   "n": 3,
+   "animal": "POSSUM",
+   "emoji": "💀",
+   "tier": "B",
+   "verdict": "SCARED OF HIMSELF"
+  },
+  "r2": {
+   "n": 2,
+   "animal": "GOAT",
+   "emoji": "🐐",
+   "tier": "A",
+   "verdict": "SCREAMS AT BILLS"
+  },
+  "r1": {
+   "n": 1,
+   "animal": "HUSKY",
+   "emoji": "🐺",
+   "tier": "S",
+   "verdict": "OSCAR WINNER"
+  }
+ },
+ "accent": "#ff5ec4",
+ "shakeWords": [
+  "sued",
+  "died",
+  "bill",
+  "know",
+  "money"
+ ]
 }

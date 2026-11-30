@@ -22,7 +22,7 @@ def synth1(text, ls):
     buf.seek(0)
     with wave.open(buf) as w: a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32)
     nz = np.where(np.abs(a) > 250)[0]
-    return a[max(0, nz[0] - 150): nz[-1] + 300]
+    return a[max(0, nz[0] - 150): nz[-1] + int(0.12 * SR)]
 
 def words_of(s): return re.sub(r"[^a-z0-9' ]", " ", s.lower()).split()
 def hear(a):

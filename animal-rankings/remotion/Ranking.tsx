@@ -8,7 +8,7 @@ type Shot = {src: string; start: number; end: number; intro?: string | null; mem
 export type Timeline = {
   fps: number; total: number; title: string; topic: string;
   ranks: Record<string, Rank>; lines: Line[]; words: Word[]; shots: Shot[];
-  accent?: string; emojis?: Record<string, string>; hookSticker?: string; shakeWords?: string[];
+  accent?: string; tierLabel?: string; emojis?: Record<string, string>; hookSticker?: string; shakeWords?: string[];
 };
 
 const INK = '#14112b';
@@ -43,6 +43,7 @@ export const Ranking: React.FC<Timeline> = (T) => {
   const frame = useCurrentFrame();
   const t = frame / T.fps;
   const emojis = {...DEFAULT_EMOJI, ...(T.emojis || {})};
+  const AC = T.accent || '#ffc924';
   const shakeWords = T.shakeWords || ['louder', 'hostage', 'heist'];
 
   const segStart = (seg: string) => T.lines.find((l) => l.seg === seg)?.start ?? T.total;
@@ -112,7 +113,7 @@ export const Ranking: React.FC<Timeline> = (T) => {
       {!inOutro && (
         <div style={{position: 'absolute', top: 150, left: 0, right: 0, textAlign: 'center', lineHeight: 1}}>
           <div style={{fontFamily: 'Lilita', fontSize: 50, color: '#fff', letterSpacing: 2, ...stroke(10, 5)}}>RANKING ANIMALS BY</div>
-          <div style={{fontSize: 60, color: '#ffc924', marginTop: 10, ...stroke(13, 7)}}>{T.topic}</div>
+          <div style={{fontSize: 60, color: AC, marginTop: 10, ...stroke(13, 7)}}>{T.topic}</div>
         </div>
       )}
 
@@ -126,8 +127,8 @@ export const Ranking: React.FC<Timeline> = (T) => {
             const active = curSeg === seg;
             return (
               <div key={seg} style={{display: 'flex', alignItems: 'center', height: 64, width: 430, marginBottom: 10, borderRadius: 18,
-                background: active ? 'rgba(255,201,36,.92)' : 'rgba(20,17,43,.74)', border: `5px solid ${INK}`,
-                transform: `scale(${active ? 1.06 : 1})`, transformOrigin: 'left center', boxShadow: active ? '0 0 30px rgba(255,201,36,.7)' : 'none'}}>
+                background: active ? AC : 'rgba(20,17,43,.74)', border: `5px solid ${INK}`,
+                transform: `scale(${active ? 1.06 : 1})`, transformOrigin: 'left center', boxShadow: active ? `0 0 30px ${AC}` : 'none'}}>
                 <div style={{width: 64, height: 64, marginLeft: -5, borderRadius: 16, border: `5px solid ${INK}`, background: on ? TIER[r.tier] : '#6b6880',
                   display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 40, color: INK, paddingTop: 6}}>{r.n}</div>
                 <div style={{marginLeft: 14, fontSize: 38, paddingTop: 6, color: active ? INK : '#fff', transform: `scale(${pop})`, transformOrigin: 'left center',
@@ -161,7 +162,7 @@ export const Ranking: React.FC<Timeline> = (T) => {
               {r.animal} <span style={{fontFamily: 'Noto Color Emoji', WebkitTextStroke: 0}}>{r.emoji}</span>
             </div>
             <div style={{display: 'inline-block', marginTop: 26, fontFamily: 'Lilita', fontSize: 50, color: INK, background: TIER[r.tier], border: `6px solid ${INK}`,
-              borderRadius: 18, padding: '10px 26px', opacity: clamp((d - 0.35) / 0.15), boxShadow: `0 8px 0 ${INK}`}}>BETRAYAL TIER: {r.tier}</div>
+              borderRadius: 18, padding: '10px 26px', opacity: clamp((d - 0.35) / 0.15), boxShadow: `0 8px 0 ${INK}`}}>{T.tierLabel || 'TIER'}: {r.tier}</div>
           </div>
         );
       })()}
@@ -198,7 +199,7 @@ export const Ranking: React.FC<Timeline> = (T) => {
             const active = t >= w.start && (i + 1 >= chunk.words.length || t < chunk.words[i + 1].start);
             const said = t >= w.start;
             return (
-              <span key={i} style={{display: 'inline-block', margin: '0 12px', fontSize: 88, color: w.emph ? '#ffc924' : active ? '#7ef0ff' : '#fff',
+              <span key={i} style={{display: 'inline-block', margin: '0 12px', fontSize: 88, color: w.emph ? AC : active ? '#7ef0ff' : '#fff',
                 opacity: said ? 1 : 0.92, transform: `scale(${active ? 1.12 : 1})`, ...stroke(15, 8)}}>{w.w.toUpperCase()}</span>
             );
           })}
@@ -210,7 +211,7 @@ export const Ranking: React.FC<Timeline> = (T) => {
         const d = t - outroStart;
         return (
           <AbsoluteFill style={{alignItems: 'center'}}>
-            <div style={{marginTop: 250, fontSize: 96, color: '#ffc924', transform: `scale(${backOut(d / 0.35)})`, ...stroke(16, 10)}}>FINAL RANKING</div>
+            <div style={{marginTop: 250, fontSize: 96, color: AC, transform: `scale(${backOut(d / 0.35)})`, ...stroke(16, 10)}}>FINAL RANKING</div>
             <div style={{marginTop: 30}}>
               {rankEntries.map(([seg, r], i) => {
                 const dd = d - 0.15 - i * 0.12;
