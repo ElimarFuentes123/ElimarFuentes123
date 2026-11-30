@@ -69,6 +69,30 @@ What's the scariest legend from YOUR country? 👇
 Which country should we go to next? 🇧🇷 Brazil, 🇯🇵 Japan, 🇲🇽 Mexico or 🏴 Scotland? 👇
 ```
 
+## Second Short: Kapre Part 2
+File: `renders/kapre-2.mp4` (1080×1920, 1:49)
+
+**Title:**
+```
+If you wake up with your shirt inside out, DON'T fix it 👕 #shorts
+```
+**Description:**
+```
+In the Philippines, if you wake up with your shirt inside out… don't fix it. Something turned it for you, and it had a reason. 🌳
+Part 2 of the Kapre story: the night I drove out in the rain to find my brother under the balete tree.
+
+Missed Part 1? It's on the channel 👁️
+Which country's legend should we tell next? 👇
+
+#scarystories #folklore #kapre #horrorstories #urbanlegends #shorts
+```
+**Tags:** `kapre, philippine folklore, scary stories, horror shorts, urban legends, shirt inside out, balete tree, creepy true stories`
+**Pinned comment:**
+```
+Part 3 or a new country? 🇧🇷 Brazil, 🇯🇵 Japan, 🇲🇽 Mexico or 🏴 Scotland? 👇
+```
+**Tip:** after it's up, edit Part 1 and add Part 2 as its **Related video** (Shorts editor → Related video) so Part 1 viewers flow into it.
+
 ## Posting plan (US audience)
 - **Time:** 12–3 PM or 6–9 PM **US Eastern** = **1–4 AM or 7–10 AM Philippine time**. Use YouTube's **Schedule** option so you don't have to stay up.
 - **How often:** 3–4 Shorts a week. Part 2 comes 1–2 days after Part 1.
