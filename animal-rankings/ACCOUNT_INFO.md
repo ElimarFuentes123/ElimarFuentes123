@@ -72,7 +72,7 @@ US references, English titles and posting at US times. The country setting doesn
 6. Turn on **2-Step Verification** for the Gmail, so the channel can't be stolen.
 
 ## Posting plan (US audience)
-- Post 12–3 PM or 6–9 PM **Eastern Time** (1–4 AM or 7–10 AM Philippine time).
+- Post 4–6 PM or 7–9 PM **Eastern Time** (5–7 AM or 8–10 AM Philippine time), scheduled in YouTube Studio. From the channel's Studio data (2026-11-30): US viewers are 6.2% of views but 13.3% of watch time; 74% of viewers are aged 25–44.
 - Start with 1 Short a day if you can, or at least 3–4 a week.
 - Monetization (YouTube Partner Program): 1,000 subscribers plus either 10M Shorts views in 90 days
   or 4,000 watch hours. Monthly 8+ min compilations of the Shorts help with watch hours.

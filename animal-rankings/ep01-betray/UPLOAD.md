@@ -25,4 +25,4 @@ Hook @cat_videodaily
 **Tags:** animal ranking, ranking animals, funny animals, animal tier list, cat betrayal, funny cats, funny dogs, raccoon stealing, talking parrot, goldfish
 
 Audience: not made for kids · Category: Pets & Animals · Altered content: No
-Post: 12–3 PM or 6–9 PM Eastern (1–4 AM or 7–10 AM Philippine time)
+Post (schedule in YouTube Studio): 4–6 PM or 7–9 PM Eastern = 5–7 AM or 8–10 AM Philippine time (from the channel's Studio data, 2026-11-30)
