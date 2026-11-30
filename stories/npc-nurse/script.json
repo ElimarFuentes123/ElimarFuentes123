@@ -1,0 +1,23 @@
+{
+ "title": "In this world, when the player gets knocked out, he wakes up at the hospital",
+ "series": "NPC Nico (In This World) - episode 5",
+ "tts": {"engine": "kokoro", "voice": "am_liam", "speed": 1.1, "pitch": 0, "note": "user's chosen NPC Nico voice (Liam from their MP3)"},
+ "gap": 0.12,
+ "musicSwitchLine": 5,
+ "lines": [
+  { "text": "In this world, when the player gets knocked out, he wakes up at the hospital. Good as *new*.", "shots": ["hook_crash", "hospital_doors"], "sfx": [["thunder", 0.0], ["whoosh", 0.55]] },
+  { "text": "Car crash. Jet ski crash. Once, a *shopping cart* crash.", "shots": ["crash_car", "crash_jetski", "crash_cart"], "sfx": [["thunder", 0.08], ["thunder", 0.42], ["laugh", 0.9]] },
+  { "text": "And every single time, the nurse who patches him up is my *mom*.", "shots": ["mom_reveal"], "sfx": [["sparkle", 0.7]], "pop": [[0.85, "MY MOM", "#5ff2ff"]] },
+  { "text": "Nine thousand times. Same bed. Same bandage. Same line.", "shots": ["bed_loop_a", "bed_loop_b", "bed_loop_c"], "pop": [[0.08, "9,000 TIMES", "#ff3e9a"]] },
+  { "text": "Take care of yourself, sweetie.", "shots": ["mom_line"] },
+  { "text": "He never said anything back. Players never do.", "shots": ["player_leaves"] },
+  { "text": "Mom works double shifts. She eats dinner standing up. Nobody ever checks on *her*.", "shots": ["mom_tired", "mom_dinner"] },
+  { "text": "Then on Thanksgiving night, the doors opened. No crash. No sirens.", "shots": ["doors_quiet"], "pop": [[0.2, "THANKSGIVING", "#ff8a3d"]], "pause": 0.3 },
+  { "text": "It was the player. Not a *scratch* on him.", "shots": ["player_walks_in"] },
+  { "text": "He walked up to my mom, and handed her a plate. Turkey, mashed potatoes, and pumpkin pie.", "shots": ["plate_handoff", "plate_close"], "sfx": [["sparkle", 0.6]] },
+  { "text": "Then he said her line back to her.", "shots": ["mom_shock"], "pause": 0.45 },
+  { "text": "Take care of yourself.", "shots": ["player_line"], "sfx": [["sparkle", 0.3]], "pause": 0.4 },
+  { "text": "Mom cried. I cried. The guy in bed three cried, and he was *asleep*.", "shots": ["mom_cry", "nico_cry", "bed_three"], "sfx": [["laugh", 0.92]] },
+  { "text": "In this world, the player always comes back to the hospital. That night, he came back for *her*. Follow for part six.", "shots": ["end_hug", "follow_card"] }
+ ]
+}
