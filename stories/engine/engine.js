@@ -243,7 +243,7 @@ const clouds = new THREE.Group(); sky.add(clouds);
     for (let k = 0; k < 5; k++) { const s = new THREE.Mesh(new THREE.SphereGeometry(30 + r() * 25, 12, 8), cm); s.position.set((k - 2) * 38, r() * 20, 0); g.add(s); } clouds.add(g); } }
 
 export const sun = new THREE.DirectionalLight('#fff4e0', 3.2);
-sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096);
 Object.assign(sun.shadow.camera, { left: -32, right: 32, top: 32, bottom: -32, near: 1, far: 160 });
 sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.02;
 scene.add(sun, sun.target);
@@ -608,19 +608,26 @@ export function cam(p0, p1, l0, l1, k, fov = 50) {
   if (shake.amp > 0) { camera.position.x += (Math.random() - 0.5) * shake.amp; camera.position.y += (Math.random() - 0.5) * shake.amp; }
 }
 export function camAt() { return camLook.clone(); }
-const fx = { flash: 0, flashColor: '255,255,255', dark: 0, gray: 0 };
+const fx = { flash: 0, flashColor: '255,255,255', dark: 0, gray: 0, zoom: 1, zx: 0.5, zy: 0.5, filter: '', glitch: 0, rgb: 0, whip: 0 };
 export const effects = {
   flash(a, color = '255,255,255') { fx.flash = Math.max(fx.flash, a); fx.flashColor = color; },
   shake(a) { shake.amp = a; },
   darken(a) { fx.dark = a; },
   gray(a) { fx.gray = a; },
+  // editing pack: punch-in zoom about a screen point (0..1), CSS color grade, VHS glitch, RGB split, whip blur
+  zoom(z, x = 0.5, y = 0.5) { fx.zoom = Math.max(fx.zoom, z); fx.zx = x; fx.zy = y; },
+  grade(css) { fx.filter = css; },
+  glitch(a) { fx.glitch = Math.max(fx.glitch, a); },
+  rgb(a) { fx.rgb = Math.max(fx.rgb, a); },
+  whip(a) { fx.whip = Math.max(fx.whip, a); },
 };
+const tmp = document.createElement('canvas'); tmp.width = W; tmp.height = H; const tctx = tmp.getContext('2d');
 const props = [];
 export function prop(p) { props.push(p); return p; }
 
 const FILLER = new Set(['a', 'an', 'the', 'and', 'of', 'to', 'in', 'on', 'it', 'is', 'was', 'i', 'my', 'he', 'his', 'her', 'for', 'at', 'so', 'but', 'with', 'that', 'just']);
 
-export async function run({ timings, shots, captionStyle = 'lime', perFrame, overlay }) {
+export async function run({ timings, shots, captionStyle = 'lime', perFrame, overlay, transitions = false, quality = 0.92 }) {
   const T = timings;
   const out = document.getElementById('out'), ctx = out.getContext('2d');
   await document.fonts.load('800 80px Cap');
@@ -641,7 +648,7 @@ export async function run({ timings, shots, captionStyle = 'lime', perFrame, ove
   window.renderAt = (time) => {
     for (const c of chars) { c.hide(); c.grey = 0; c.handGrey = [0, 0]; c.o.look = 0; c.headP.visible = true; }
     for (const p of props) p.visible = false;
-    sparkles.visible = false; fx.flash = 0; fx.dark = 0; fx.gray = 0; shake.amp = 0;
+    sparkles.visible = false; fx.flash = 0; fx.dark = 0; fx.gray = 0; shake.amp = 0; fx.zoom = 1; fx.zx = 0.5; fx.zy = 0.5; fx.filter = ''; fx.glitch = 0; fx.rgb = 0; fx.whip = 0;
     let si = list.findIndex((s) => time >= s.start && time < s.end); if (si < 0) si = list.length - 1;
     const s = list[si], t = time - s.start, d = s.end - s.start;
     if (!shots[s.name]) throw new Error('missing shot ' + s.name);
@@ -652,8 +659,18 @@ export async function run({ timings, shots, captionStyle = 'lime', perFrame, ove
     sky.position.copy(camera.position);
     sun.target.position.copy(camLook); sun.position.copy(camLook).add(sunOffset);
     renderer.render(scene, camera);
-    ctx.filter = fx.gray > 0 ? `grayscale(${fx.gray})` : 'none';
-    ctx.drawImage(renderer.domElement, 0, 0); ctx.filter = 'none';
+    if (transitions && si > 0) { const dt = time - s.start; if (dt < 0.14) { fx.whip = Math.max(fx.whip, 1 - dt / 0.14); fx.flash = Math.max(fx.flash, 0.18 * (1 - dt / 0.14)); } }
+    const filt = [fx.gray > 0 ? `grayscale(${fx.gray})` : '', fx.filter].join(' ').trim();
+    ctx.filter = filt || 'none';
+    ctx.save();
+    if (fx.zoom > 1.0001) { const ox = fx.zx * W, oy = fx.zy * H; ctx.translate(ox, oy); ctx.scale(fx.zoom, fx.zoom); ctx.translate(-ox, -oy); }
+    ctx.drawImage(renderer.domElement, 0, 0); ctx.restore(); ctx.filter = 'none';
+    if (fx.whip > 0 || fx.rgb > 0 || fx.glitch > 0) {
+      tctx.drawImage(out, 0, 0);
+      if (fx.whip > 0) { ctx.globalAlpha = 0.22; for (let k = 1; k <= 5; k++) { ctx.drawImage(tmp, -k * 26 * fx.whip, 0); ctx.drawImage(tmp, k * 26 * fx.whip, 0); } ctx.globalAlpha = 1; }
+      if (fx.rgb > 0) { const d = 12 * fx.rgb; ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = 0.35; ctx.filter = 'sepia(1) saturate(8) hue-rotate(-50deg)'; ctx.drawImage(tmp, -d, 0); ctx.filter = 'sepia(1) saturate(8) hue-rotate(160deg)'; ctx.drawImage(tmp, d, 0); ctx.filter = 'none'; ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; }
+      if (fx.glitch > 0) { const seed = Math.floor(time * 24); let r = seed * 9301 + 49297; const rnd = () => ((r = (r * 9301 + 49297) % 233280) / 233280); for (let i = 0; i < 9; i++) { const y = rnd() * H, h = 20 + rnd() * 120, dx = (rnd() - 0.5) * 140 * fx.glitch; ctx.drawImage(tmp, 0, y, W, h, dx, y, W, h); } ctx.fillStyle = `rgba(255,255,255,${0.05 * fx.glitch})`; for (let y = 0; y < H; y += 6) ctx.fillRect(0, y, W, 2); }
+    }
     const vg = ctx.createRadialGradient(W / 2, H * 0.48, H * 0.32, W / 2, H * 0.5, H * 0.75);
     vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.32)'); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
     if (fx.dark > 0) { ctx.fillStyle = `rgba(0,0,0,${fx.dark})`; ctx.fillRect(0, 0, W, H); }
@@ -673,7 +690,7 @@ export async function run({ timings, shots, captionStyle = 'lime', perFrame, ove
     }
     const fadeOut = clamp01((time - (T.duration - 1.3)) / 1.0);
     if (fadeOut > 0) { ctx.fillStyle = `rgba(0,0,0,${fadeOut})`; ctx.fillRect(0, 0, W, H); }
-    return out.toDataURL('image/jpeg', 0.92);
+    return out.toDataURL('image/jpeg', quality);
   };
   window.duration = T.duration;
   window.ready = true;

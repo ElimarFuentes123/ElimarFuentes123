@@ -111,6 +111,37 @@ def sfx(kind, t0):
         for j in range(3):
             ln = 0.42; tt = np.arange(int(ln * SR)) / SR
             add(norm(np.sign(np.sin(2 * np.pi * 172 * tt)) * lp(np.ones(len(tt)), 50) + rnd.standard_normal(len(tt)) * 0.05) * np.minimum(1, tt / 0.01) * np.minimum(1, (ln - tt) / 0.02), t0 + j * 0.75, 0.18)
+    elif kind == "door":  # car door open/close thunk
+        for off, g in ((0.0, 0.5), (0.55, 0.9)):
+            ln = 0.35; tt = np.arange(int(ln * SR)) / SR
+            add(norm(lp(rnd.standard_normal(len(tt)), 700) * np.exp(-tt * 25) + np.sin(2 * np.pi * 90 * tt) * np.exp(-tt * 20)), t0 + off, g * 0.7)
+    elif kind == "engine":  # car start + idle
+        ln = 4.5; tt = np.arange(int(ln * SR)) / SR; f = 38 + 14 * np.minimum(1, tt / 0.8) + 3 * np.sin(tt * 7)
+        x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.5 + lp(rnd.standard_normal(len(tt)), 300)
+        add(norm(lp(x, 500) * np.minimum(1, tt / 0.3) * np.minimum(1, (ln - tt) / 1.2)), t0, 0.35)
+    elif kind == "monitor":  # hospital heart monitor beeps
+        for j in range(5):
+            ln = 0.12; tt = np.arange(int(ln * SR)) / SR
+            add(np.sin(2 * np.pi * 1000 * tt) * np.minimum(1, (ln - tt) / 0.02), t0 + j * 0.9, 0.07)
+    elif kind == "river":  # rushing water bed for a whole line
+        ln = 9.0; tt = np.arange(int(ln * SR)) / SR
+        x = bp(rnd.standard_normal(len(tt)), 200, 2500) * (0.8 + 0.2 * np.sin(tt * 3.1)) * np.minimum(1, tt / 0.8) * np.minimum(1, (ln - tt) / 1.5)
+        add(norm(x), t0, 0.4, -0.2); add(norm(np.roll(x, 3000)), t0, 0.3, 0.2)
+    elif kind == "crack":  # bamboo bridge snapping + splash
+        for j in range(5):
+            ln = 0.15; tt = np.arange(int(ln * SR)) / SR
+            add(norm(bp(rnd.standard_normal(len(tt)), 800, 5000) * np.exp(-tt * 40)), t0 + j * 0.11 + rnd.uniform(0, 0.05), 0.6)
+        sfx("hit", t0 + 0.55)
+        ln = 1.8; tt = np.arange(int(ln * SR)) / SR
+        add(norm(lp(rnd.standard_normal(len(tt)), 1800) * np.exp(-tt * 2.5) * np.minimum(1, tt / 0.03)), t0 + 0.7, 0.6)
+    elif kind == "spark":  # electric crackle + buzz
+        ln = 1.4; tt = np.arange(int(ln * SR)) / SR
+        buzz = np.sign(np.sin(2 * np.pi * 120 * tt)) * 0.3 * np.exp(-tt * 1.5)
+        cr = rnd.standard_normal(len(tt)) * (rnd.random(len(tt)) > 0.995) * 6
+        add(norm(bp(cr, 1500, 9000) + buzz), t0, 0.45, 0.1)
+    elif kind == "whoosh":
+        ln = 0.35; tt = np.arange(int(ln * SR)) / SR
+        add(norm(bp(rnd.standard_normal(len(tt)), 500, 4000) * np.sin(np.pi * tt / ln) ** 2), t0 - 0.15, 0.12)
     elif kind == "riser":
         ln = 3.0; tt = np.arange(int(ln * SR)) / SR
         x = bp(rnd.standard_normal(len(tt)), 400, 3000) * (tt / ln) ** 2
@@ -119,6 +150,20 @@ def sfx(kind, t0):
 for ln in lines:
     d = ln["end"] - ln["start"]
     for kind, frac in ln.get("sfx", []): sfx(kind, ln["start"] + frac * d)
+# whoosh on every shot cut (matches the engine's whip transitions)
+if T.get("whoosh", True):
+    for i, ln in enumerate(lines):
+        s0 = 0 if i == 0 else ln["start"] - 0.08; s1 = lines[i + 1]["start"] - 0.08 if i + 1 < len(lines) else dur
+        w = ln.get("weights") or [1] * len(ln["shots"]); tot = sum(w); acc = s0
+        for j in range(len(ln["shots"])):
+            if acc > 0.2: sfx("whoosh", acc)
+            acc += (s1 - s0) * w[j] / tot
+# rain ambience for the whole episode
+if T.get("ambience") == "rain":
+    x = bp(rnd.standard_normal(n), 800, 9000) * 0.6 + lp(rnd.standard_normal(n), 400) * 0.4
+    drops = (rnd.random(n) > 0.9993) * rnd.standard_normal(n) * 4
+    rain = norm(x + bp(drops, 2000, 8000)) * 0.16 * np.minimum(1, t / 1.5)
+    L += rain; R += np.roll(rain, 700)
 # riser into the last hit
 last = lines[-1]
 for kind, frac in last.get("sfx", []):
