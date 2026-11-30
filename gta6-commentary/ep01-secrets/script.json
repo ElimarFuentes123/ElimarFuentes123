@@ -1,0 +1,27 @@
+{
+  "channel": "Vice City Files",
+  "episode": 1,
+  "title": "7 GTA 6 Secrets Rockstar Didn't Tell You About 🤯 #gta6",
+  "voice": "piper en_US-ryan-high, length_scale 0.88",
+  "target_length_s": 52,
+  "lines": [
+    {"id": "hook",  "clip": "h01", "text": "Rockstar hid these secrets in GTA 6, and they didn't tell anybody."},
+    {"id": "d7",    "clip": "d07", "text": "Number seven. At a random yard sale, you can buy Arthur Morgan's hat for five bucks. Five dollars, for a legend."},
+    {"id": "d6",    "clip": "d06", "text": "Number six. Dig into your phone settings, and you'll find the Wind Chimes ringtone. The same one Michael used in GTA 5."},
+    {"id": "d5",    "clip": "d05", "text": "Number five. Climb the radio tower, and there's a bird's nest with an actual Easter egg inside. Throw it, and you unlock a secret cutscene."},
+    {"id": "d4",    "clip": "d04", "text": "Number four. Drive the back roads near the Starlet Motel at night, and a UFO might abduct you. Honestly, that's just Florida."},
+    {"id": "d3",    "clip": "d03", "text": "Number three. Bigfoot is real. Well, Florida's version, the Skunk Ape. Grab the flyer at Skeeter's bar, and it turns into a whole side quest."},
+    {"id": "d2",    "clip": "d02", "text": "Number two. Inside a garage in Rialto Islands, there's a painting of the cursed jade mask from Undead Nightmare. Zombies in Leonida, anyone?"},
+    {"id": "d1a",   "clip": "d01a", "text": "And number one. Back in 2021, Rockstar slipped a photo of a random house into the San Andreas remaster. Fans said it was the first look at GTA 6."},
+    {"id": "d1b",   "clip": "d01b", "text": "They were right. That exact house is in Belville. Rockstar teased this game five years ago, and nobody believed it."},
+    {"id": "outro", "clip": "d01b", "text": "Which one did you already know? Tell me in the comments, and subscribe for more Vice City Files."}
+  ],
+  "sources": [
+    "https://www.redbull.com/int-en/gta-6-easter-eggs",
+    "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida",
+    "https://www.gamingbible.com/news/gta-6-easter-eggs-778903-20261120",
+    "https://keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg",
+    "https://kotaku.com/turns-out-gta-san-andreas-remastered-was-teasing-gta-6-back-in-2021-2000758132",
+    "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/"
+  ]
+}
