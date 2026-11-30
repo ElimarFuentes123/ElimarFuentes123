@@ -1,0 +1,27 @@
+{
+ "title": "In this town, any hungry kid gets free donuts",
+ "tts": {"engine": "kokoro", "voice": "am_liam", "speed": 0.96, "pitch": 0, "note": "channel voice match (ElevenLabs Liam TX3LPaxmHKxFdv7VOQHJ)"},
+ "gap": 0.16,
+ "musicSwitchLine": 3,
+ "hook": {"text": "Free donuts for any hungry kid…|except ME 🍩", "dur": 2.2},
+ "endCard": "Follow for the next town 🏘️",
+ "lines": [
+  { "text": "In this town, any kid who walks into Sal's Donuts and says, I'm hungry, gets breakfast. *Free*.", "shots": ["shop_ext", "counter_wide"], "grade": "happy", "pop": [["🍩", 0.85]], "sfx": [["pop", 0.85]] },
+  { "text": "Football players before practice. Kids who missed the bus. Even the mayor's son, *once*.", "shots": ["football_kids", "bus_kid", "mayor_son"], "grade": "happy", "pop": [["🏈", 0.1], ["🚌", 0.45]] },
+  { "text": "Everyone in town has said it at least once. Except *me*.", "shots": ["kid_window"], "grade": "cool" },
+  { "text": "My mom works double shifts at the hospital. Some mornings, breakfast is a glass of *water*.", "shots": ["mom_leaves", "water_glass"], "grade": "cool", "pause": 0.3 },
+  { "text": "But I'd rather walk past that window hungry than say it out loud.", "shots": ["walk_past"], "grade": "cool", "pause": 0.3 },
+  { "text": "Still, I noticed things.", "shots": ["kid_notice"], "grade": "warm", "pause": 0.3 },
+  { "text": "Every Monday, there's a white box on our porch. A dozen donuts. *No* note.", "shots": ["porch_box", "box_open"], "grade": "warm", "pop": [["📦", 0.15]] },
+  { "text": "Sal always looks away when I walk by.", "shots": ["sal_looks_away"], "grade": "warm" },
+  { "text": "And there's an old fire helmet hanging behind his counter. Number *51*.", "shots": ["helmet_wide", "helmet_close"], "grade": "warm", "sfx": [["heartbeat", 0.75]], "pause": 0.3 },
+  { "text": "My dad was a firefighter. Engine *51*.", "shots": ["dad_photo"], "grade": "flashback", "pop": [["🚒", 0.5]], "pause": 0.35 },
+  { "text": "He passed away when I was six.", "shots": ["kid_sad"], "grade": "cool", "pause": 0.45 },
+  { "text": "One freezing morning, I finally walked in.", "shots": ["kid_enters"], "grade": "cool", "sfx": [["creak", 0.4]] },
+  { "text": "Before I could say a word, Sal set down a plate, and said, You never have to say it, kid.", "shots": ["sal_plate", "sal_talk"], "grade": "warm", "pause": 0.35 },
+  { "text": "Twelve years ago, your dad carried my daughter out of a fire.", "shots": ["fire_flashback"], "grade": "flashback", "pop": [["🔥", 0.3]], "pause": 0.35 },
+  { "text": "I made that rule the very next day. For *you*.", "shots": ["sal_close", "kid_tears"], "grade": "warm", "pause": 0.4 },
+  { "text": "So every kid in this town eats, just so one of them would never have to ask.", "shots": ["shop_full"], "grade": "happy", "pop": [["❤️", 0.7]], "pause": 0.35 },
+  { "text": "In this town, you only have to say you're hungry. Unless someone already *knows*.", "shots": ["end_pull"], "grade": "warm" }
+ ]
+}
