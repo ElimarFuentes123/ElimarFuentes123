@@ -29,6 +29,7 @@ export function makeEditPack({ T, SCRIPT, transition = 'whip', popStyle = 'text'
       if (t < 0.14 && time > 0.3) {
         const a = 1 - t / 0.14;
         if (transition === 'whip') { snap(ctx); ctx.save(); for (let k = 1; k <= 5; k++) { ctx.globalAlpha = 0.18 * a; ctx.drawImage(tmp, k * 38 * a, 0); ctx.drawImage(tmp, -k * 38 * a, 0); } ctx.restore(); }
+        else if (transition === 'zoom') { snap(ctx); ctx.save(); for (let k = 1; k <= 4; k++) { const sc = 1 + 0.05 * k * a; ctx.globalAlpha = 0.22 * a; ctx.drawImage(tmp, W * (1 - sc) / 2, H * (1 - sc) / 2, W * sc, H * sc); } ctx.restore(); }
         else if (transition === 'flash') { snap(ctx); const s = 1 + 0.06 * a; ctx.drawImage(tmp, W * (1 - s) / 2, H * (1 - s) / 2, W * s, H * s); ctx.fillStyle = `rgba(255,255,255,${0.55 * a})`; ctx.fillRect(0, 0, W, H); }
       }
       if (grade && GRADES[grade]) { const [c, op] = GRADES[grade]; ctx.save(); ctx.globalCompositeOperation = op; ctx.fillStyle = c; ctx.fillRect(0, 0, W, H); ctx.restore(); }
@@ -39,6 +40,7 @@ export function makeEditPack({ T, SCRIPT, transition = 'whip', popStyle = 'text'
         const s = dt < 0.12 ? 0.6 + dt / 0.12 * 0.5 : 1.1 - Math.min(0.1, dt - 0.12); const alpha = dt > 0.85 ? (1 - dt) / 0.15 : 1;
         ctx.save(); ctx.globalAlpha = alpha; ctx.translate(W / 2, H * 0.42); ctx.rotate(-0.06); ctx.scale(s, s);
         if (popStyle === 'ribbon') { ctx.font = '800 96px Cap'; const w = ctx.measureText(p.text).width + 120; ctx.fillStyle = p.color; ctx.beginPath(); ctx.moveTo(-w / 2 - 30, -70); ctx.lineTo(w / 2, -70); ctx.lineTo(w / 2 + 30, 70); ctx.lineTo(-w / 2, 70); ctx.closePath(); ctx.fill(); ctx.lineWidth = 10; ctx.strokeStyle = '#120a24'; ctx.stroke(); txt(ctx, p.text, 0, 4, 96, '#ffffff'); }
+        else if (popStyle === 'sticker') { ctx.font = '800 100px Cap'; const w = ctx.measureText(p.text).width + 110; ctx.rotate(0.1); ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.roundRect(-w / 2 - 14, -84, w + 28, 168, 50); ctx.fill(); ctx.fillStyle = p.color; ctx.beginPath(); ctx.roundRect(-w / 2, -70, w, 140, 40); ctx.fill(); txt(ctx, p.text, 0, 4, 100, '#ffffff'); }
         else txt(ctx, p.text, 0, 0, 110, p.color);
         ctx.restore();
       }

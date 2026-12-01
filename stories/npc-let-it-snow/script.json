@@ -1,0 +1,24 @@
+{
+ "title": "In this world, it has never snowed",
+ "series": "NPC Nico (In This World) - episode 6",
+ "tts": {"engine": "kokoro", "voice": "am_liam", "speed": 1.1, "pitch": 0, "note": "user's chosen NPC Nico voice (Liam from their MP3)"},
+ "gap": 0.12,
+ "musicSwitchLine": 6,
+ "music": {"bells": true},
+ "lines": [
+  { "text": "In this world, it's eighty five degrees and sunny. Every. Single. Day. It has *never* snowed.", "shots": ["hook_heat", "thermo", "sun_beach"], "sfx": [["whoosh", 0.0]], "pop": [[0.12, "85°F", "#ff8a3d"]] },
+  { "text": "Santa wears shorts. The reindeer are flamingos. The Christmas trees are *palm* trees.", "shots": ["santa_shorts", "flamingos", "palm_tree_xmas"], "sfx": [["laugh", 0.3], ["pop", 0.6], ["sparkle", 0.9]] },
+  { "text": "And my little sister Mia only wants one thing for Christmas.", "shots": ["mia_letter"] },
+  { "text": "Snow.", "shots": ["mia_snow_wish"], "pause": 0.35, "pop": [[0.3, "SNOW", "#5ff2ff"]] },
+  { "text": "So I tried everything. Shaved ice from the ice cream truck.", "shots": ["try_icecream"], "sfx": [["clicks", 0.6]] },
+  { "text": "A pillow fight on the roof. A leaf blower full of paper.", "shots": ["try_pillow", "try_blower"], "sfx": [["whoosh", 0.3], ["whoosh", 0.8]] },
+  { "text": "It all melted. Or blew into the *mayor's* pool.", "shots": ["mayor_pool"], "sfx": [["laugh", 0.6]] },
+  { "text": "On Christmas Eve, Mia sat by the window, still waiting.", "shots": ["mia_window"], "pause": 0.4 },
+  { "text": "Then the player pulled up. He saw her. He saw the paper snow all over the street.", "shots": ["player_arrives", "player_sees"] },
+  { "text": "And he pulled out his phone and typed something.", "shots": ["phone_type"], "sfx": [["click", 0.2], ["click", 0.4], ["click", 0.6], ["click", 0.8]] },
+  { "text": "Let. It. Snow.", "shots": ["code_screen"], "sfx": [["sparkle", 0.9]], "pause": 0.3 },
+  { "text": "And for the first time ever, it *snowed*. On the beach. On the palm trees. On the flamingos.", "shots": ["snow_city", "snow_beach", "snow_flamingo"], "sfx": [["cheer", 0.2]] },
+  { "text": "Mia ran outside and caught a snowflake on her tongue.", "shots": ["mia_tongue"], "sfx": [["sparkle", 0.6]] },
+  { "text": "In this world, it never snows. Unless a player knows the *code*. Merry Christmas. Follow for part seven.", "shots": ["end_family", "follow_card"] }
+ ]
+}
