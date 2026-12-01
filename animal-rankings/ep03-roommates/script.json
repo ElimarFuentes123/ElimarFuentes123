@@ -3,36 +3,147 @@
  "topic": "WORST ROOMMATES",
  "tierLabel": "NIGHTMARE TIER",
  "accent": "#3ee0a0",
- "tts": {"engine": "piper", "voice": "en_US-ryan-high", "length_scale": 0.88},
+ "tts": {
+  "engine": "piper",
+  "voice": "en_US-ryan-high",
+  "length_scale": 0.88
+ },
  "gap": 0.12,
  "lines": [
-  {"seg": "hook", "text": "Ranking animals by how bad they'd be as *roommates*."},
-  {"seg": "hook", "text": "Number one would make you *move out*."},
-  {"seg": "r5", "text": "At number five, it's the *hamster*."},
-  {"seg": "r5", "text": "Quiet all day. Then at three in the morning, he starts *cardio*."},
-  {"seg": "r4", "text": "At number four, it's the *golden retriever*."},
-  {"seg": "r4", "text": "Great guy. Zero *boundaries*."},
-  {"seg": "r4", "text": "You're in the bathroom? He's in the bathroom *too*."},
-  {"seg": "r3", "text": "At number three, it's the *bunny*."},
-  {"seg": "r3", "text": "Looks innocent. Ate every phone *charger* in the house."},
-  {"seg": "r3", "text": "Now your phone is at two *percent*."},
-  {"seg": "r2", "text": "At number two, it's the *pug*."},
-  {"seg": "r2", "text": "He snores like a leaf blower all night."},
-  {"seg": "r2", "text": "Your HOA already sent a *letter*."},
-  {"seg": "r1", "text": "And number one."},
-  {"seg": "r1", "text": "It's the *goose*!"},
-  {"seg": "r1", "text": "He doesn't pay rent. He doesn't do the *dishes*."},
-  {"seg": "r1", "text": "And if you walk into your own kitchen, he *attacks* you."},
-  {"seg": "outro", "text": "Which animal would you never live with? Comment below."}
+  {
+   "seg": "hook",
+   "text": "Ranking animals by how bad they'd be as *roommates*."
+  },
+  {
+   "seg": "hook",
+   "text": "Number one would make you *move out*."
+  },
+  {
+   "seg": "r5",
+   "text": "At number five, it's the *hamster*."
+  },
+  {
+   "seg": "r5",
+   "text": "Quiet all day. Then at three in the morning, he starts *cardio*."
+  },
+  {
+   "seg": "r4",
+   "text": "At number four, it's the *golden retriever*."
+  },
+  {
+   "seg": "r4",
+   "text": "Great guy. Zero *boundaries*."
+  },
+  {
+   "seg": "r4",
+   "text": "You come home, and he's on the *roof*."
+  },
+  {
+   "seg": "r4",
+   "text": "Nobody knows *how*."
+  },
+  {
+   "seg": "r3",
+   "text": "At number three, it's the *bunny*."
+  },
+  {
+   "seg": "r3",
+   "text": "Looks innocent. Ate every phone *charger* in the house."
+  },
+  {
+   "seg": "r3",
+   "text": "Now your phone is at two *percent*."
+  },
+  {
+   "seg": "r2",
+   "text": "At number two, it's the *pug*."
+  },
+  {
+   "seg": "r2",
+   "text": "He snores like a leaf blower all night."
+  },
+  {
+   "seg": "r2",
+   "text": "Your HOA already sent a *letter*."
+  },
+  {
+   "seg": "r1",
+   "text": "And number one."
+  },
+  {
+   "seg": "r1",
+   "text": "It's the *goose*!"
+  },
+  {
+   "seg": "r1",
+   "text": "He doesn't pay rent. He doesn't do the *dishes*."
+  },
+  {
+   "seg": "r1",
+   "text": "And if you walk into your own kitchen, he *attacks* you."
+  },
+  {
+   "seg": "outro",
+   "text": "Which animal would you never live with? Comment below."
+  }
  ],
- "emojis": {"roommates": "🏠", "move": "📦", "out": "📦", "hamster": "🐹", "cardio": "🏃", "boundaries": "🚧", "too": "🚽",
-            "charger": "🔌", "percent": "🪫", "letter": "✉️", "dishes": "🍽️", "attacks": "💢"},
- "shakeWords": ["cardio", "too", "percent", "letter", "attacks"],
+ "emojis": {
+  "roommates": "🏠",
+  "move": "📦",
+  "out": "📦",
+  "hamster": "🐹",
+  "cardio": "🏃",
+  "boundaries": "🚧",
+  "charger": "🔌",
+  "percent": "🪫",
+  "letter": "✉️",
+  "dishes": "🍽️",
+  "attacks": "💢",
+  "roof": "🏠",
+  "how": "🤷"
+ },
+ "shakeWords": [
+  "cardio",
+  "percent",
+  "letter",
+  "attacks",
+  "roof"
+ ],
  "ranks": {
-  "r5": {"n": 5, "animal": "HAMSTER", "emoji": "🐹", "tier": "D", "verdict": "3 AM GYM RAT"},
-  "r4": {"n": 4, "animal": "GOLDEN", "emoji": "🐕", "tier": "C", "verdict": "ZERO BOUNDARIES"},
-  "r3": {"n": 3, "animal": "BUNNY", "emoji": "🐰", "tier": "B", "verdict": "CHARGER THIEF"},
-  "r2": {"n": 2, "animal": "PUG", "emoji": "🐶", "tier": "A", "verdict": "HUMAN LEAF BLOWER"},
-  "r1": {"n": 1, "animal": "GOOSE", "emoji": "🪿", "tier": "S", "verdict": "EVICT IMMEDIATELY"}
+  "r5": {
+   "n": 5,
+   "animal": "HAMSTER",
+   "emoji": "🐹",
+   "tier": "D",
+   "verdict": "3 AM GYM RAT"
+  },
+  "r4": {
+   "n": 4,
+   "animal": "GOLDEN",
+   "emoji": "🐕",
+   "tier": "C",
+   "verdict": "ROOF CHECK"
+  },
+  "r3": {
+   "n": 3,
+   "animal": "BUNNY",
+   "emoji": "🐰",
+   "tier": "B",
+   "verdict": "CHARGER THIEF"
+  },
+  "r2": {
+   "n": 2,
+   "animal": "PUG",
+   "emoji": "🐶",
+   "tier": "A",
+   "verdict": "HUMAN LEAF BLOWER"
+  },
+  "r1": {
+   "n": 1,
+   "animal": "GOOSE",
+   "emoji": "🪿",
+   "tier": "S",
+   "verdict": "EVICT IMMEDIATELY"
+  }
  }
 }
