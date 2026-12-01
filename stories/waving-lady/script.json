@@ -1,0 +1,240 @@
+{
+ "title": "In this town, Mrs. June waves at every single car",
+ "tts": {
+  "engine": "kokoro",
+  "voice": "am_liam",
+  "speed": 0.96,
+  "pitch": 0,
+  "note": "channel voice match (ElevenLabs Liam TX3LPaxmHKxFdv7VOQHJ)"
+ },
+ "gap": 0.16,
+ "musicSwitchLine": 3,
+ "hook": {
+  "text": "40 years of waving…|here's WHY 👋",
+  "dur": 2.2
+ },
+ "endCard": "Follow for the next town 🏘️",
+ "lines": [
+  {
+   "text": "In this town, old Mrs. June waves at every single car on Maple Street. Every car. For *forty* years.",
+   "shots": [
+    "maple_wide",
+    "june_wave"
+   ],
+   "grade": "happy",
+   "pop": [
+    [
+     "👋",
+     0.55
+    ]
+   ]
+  },
+  {
+   "text": "Delivery trucks. School buses. Even the garbage truck gets a *wave*.",
+   "shots": [
+    "truck_wave",
+    "bus_wave",
+    "garbage_wave"
+   ],
+   "grade": "happy",
+   "pop": [
+    [
+     "🚚",
+     0.05
+    ],
+    [
+     "🚌",
+     0.35
+    ]
+   ]
+  },
+  {
+   "text": "Everybody waves back. Except *me*. Honestly, I thought it was kind of creepy.",
+   "shots": [
+    "kid_ignores"
+   ],
+   "grade": "cool"
+  },
+  {
+   "text": "But I noticed things.",
+   "shots": [
+    "kid_notice"
+   ],
+   "grade": "warm",
+   "pause": 0.3
+  },
+  {
+   "text": "She waves *twice* at blue pickup trucks.",
+   "shots": [
+    "blue_pickup"
+   ],
+   "grade": "warm",
+   "pop": [
+    [
+     "✌️",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "She wears the same red scarf every day, even in July.",
+   "shots": [
+    "scarf_close"
+   ],
+   "grade": "warm",
+   "pop": [
+    [
+     "🧣",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "And there's a little flag in her window, with one *blue* star.",
+   "shots": [
+    "star_flag"
+   ],
+   "grade": "warm",
+   "pop": [
+    [
+     "⭐",
+     0.7
+    ]
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Then one day, my bike chain snapped right in front of her house.",
+   "shots": [
+    "bike_break"
+   ],
+   "grade": "warm",
+   "sfx": [
+    [
+     "click",
+     0.55
+    ]
+   ],
+   "pop": [
+    [
+     "🚲",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "She brought me lemonade, and told me about Frank.",
+   "shots": [
+    "lemonade",
+    "porch_talk"
+   ],
+   "grade": "warm",
+   "pop": [
+    [
+     "🍋",
+     0.2
+    ]
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "In 1986, her husband drove off in his blue pickup to serve overseas. He promised he'd wave the second he turned onto Maple Street.",
+   "shots": [
+    "flashback_leave",
+    "flashback_drive"
+   ],
+   "grade": "flashback",
+   "pause": 0.35
+  },
+  {
+   "text": "He never came home.",
+   "shots": [
+    "june_sad"
+   ],
+   "grade": "cool",
+   "pause": 0.5
+  },
+  {
+   "text": "So she waves first. Every car. *Just in case*.",
+   "shots": [
+    "june_window"
+   ],
+   "grade": "cool",
+   "pause": 0.4
+  },
+  {
+   "text": "That night, I told my dad. And my dad told the whole town.",
+   "shots": [
+    "tell_dad",
+    "phones"
+   ],
+   "grade": "warm"
+  },
+  {
+   "text": "That Saturday, every car on Maple Street slowed down, and every driver waved at Mrs. June *first*.",
+   "shots": [
+    "parade_wide",
+    "parade_cars"
+   ],
+   "grade": "happy",
+   "sfx": [
+    [
+     "horn",
+     0.3
+    ],
+    [
+     "horn",
+     0.6
+    ],
+    [
+     "cheer",
+     0.75
+    ]
+   ],
+   "pop": [
+    [
+     "🇺🇸",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Even a blue pickup truck. *Twice*.",
+   "shots": [
+    "parade_pickup"
+   ],
+   "grade": "happy",
+   "sfx": [
+    [
+     "horn",
+     0.3
+    ],
+    [
+     "horn",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "She cried, and waved back with both hands.",
+   "shots": [
+    "june_cry"
+   ],
+   "grade": "warm",
+   "pop": [
+    [
+     "❤️",
+     0.7
+    ]
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "In this town, Mrs. June waves at every car. And now, every car waves *back*.",
+   "shots": [
+    "end_pull"
+   ],
+   "grade": "warm"
+  }
+ ]
+}

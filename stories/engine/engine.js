@@ -630,6 +630,7 @@ const GRADES = {
 let PACK = { hook: null, endCard: null, duration: 0, lines: [] };
 function strokeText(ctx, text, x, y, size, fill = '#ffffff', stroke = '#111') {
   ctx.font = `800 ${size}px Cap, "Noto Color Emoji"`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  const mw = ctx.measureText(text).width; if (mw > 880) { size = size * 880 / mw; ctx.font = `800 ${size}px Cap, "Noto Color Emoji"`; }
   ctx.lineWidth = size * 0.18; ctx.strokeStyle = stroke; ctx.strokeText(text, x, y); ctx.fillStyle = fill; ctx.fillText(text, x, y);
 }
 function drawPack(ctx, time, s, line) {
