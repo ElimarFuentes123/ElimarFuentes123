@@ -24,7 +24,7 @@
   },
   {
    "seg": "r5",
-   "text": "Quiet all day. Then at three in the morning, he starts *cardio*."
+   "text": "Quiet all day. Then at three in the morning, he starts his *workout*."
   },
   {
    "seg": "r4",
@@ -40,7 +40,8 @@
   },
   {
    "seg": "r4",
-   "text": "Nobody knows *how*."
+   "text": "Nobody knows *how*.",
+   "meme": "confused"
   },
   {
    "seg": "r3",
@@ -92,7 +93,6 @@
   "move": "📦",
   "out": "📦",
   "hamster": "🐹",
-  "cardio": "🏃",
   "boundaries": "🚧",
   "charger": "🔌",
   "percent": "🪫",
@@ -100,10 +100,11 @@
   "dishes": "🍽️",
   "attacks": "💢",
   "roof": "🏠",
-  "how": "🤷"
+  "how": "🤷",
+  "workout": "🏋️"
  },
  "shakeWords": [
-  "cardio",
+  "workout",
   "percent",
   "letter",
   "attacks",

@@ -1,26 +1,129 @@
 {
  "sources": {
-  "hook": {"file": "build/clips/hook.mp4", "crop": "1080:1564:0:214", "fit": "fitw"},
-  "r5": {"file": "build/clips/r5.mp4", "fit": "cover"},
-  "r4": {"file": "build/clips/r4.mp4", "fit": "cover"},
-  "r3": {"file": "build/clips/r3.mp4", "fit": "cover"},
-  "r2": {"file": "build/clips/r2.mp4", "fit": "cover"},
-  "r1": {"file": "build/clips/r1.mp4", "fit": "cover"}
+  "hook": {
+   "file": "build/clips/hook.mp4",
+   "crop": "1080:1564:0:214",
+   "fit": "fitw"
+  },
+  "r5": {
+   "file": "build/clips/r5.mp4",
+   "fit": "cover"
+  },
+  "r4": {
+   "file": "build/clips/r4.mp4",
+   "fit": "cover"
+  },
+  "r3": {
+   "file": "build/clips/r3.mp4",
+   "fit": "cover"
+  },
+  "r2": {
+   "file": "build/clips/r2.mp4",
+   "fit": "cover"
+  },
+  "r1": {
+   "file": "build/clips/r1.mp4",
+   "fit": "cover"
+  },
+  "meme01": {
+   "file": "build/memes/meme01.mp4",
+   "fit": "fitw"
+  }
  },
  "shots": [
-  {"at": 0, "src": "hook", "from": 0.3},
-  {"at": 1, "offset": -0.4, "src": "hook", "from": 3.3},
-  {"at": 2, "src": "r5", "from": 5.0, "freeze": true, "intro": "r5"},
-  {"at": 3, "src": "r5", "from": 3.4},
-  {"at": 4, "src": "r4", "from": 28.6, "freeze": true, "intro": "r4"},
-  {"at": 5, "src": "r4", "from": 66.0},
-  {"at": 6, "src": "r4", "from": 74.0},
-  {"at": 8, "src": "r3", "from": 0.0, "freeze": true, "intro": "r3", "_todo": "replace when the new bunny clip arrives"},
-  {"at": 9, "src": "r3", "from": 0.0},
-  {"at": 11, "src": "r2", "from": 1.0, "freeze": true, "intro": "r2"},
-  {"at": 12, "src": "r2", "from": 0.0},
-  {"at": 14, "src": "r1", "from": 1.4, "freeze": true, "intro": "r1"},
-  {"at": 16, "src": "r1", "from": 0.0}
+  {
+   "at": 0,
+   "src": "hook",
+   "from": 0.3
+  },
+  {
+   "at": 1,
+   "offset": -0.4,
+   "src": "hook",
+   "from": 3.3
+  },
+  {
+   "at": 2,
+   "src": "r5",
+   "from": 5.0,
+   "freeze": true,
+   "intro": "r5"
+  },
+  {
+   "at": 3,
+   "src": "r5",
+   "from": 3.4
+  },
+  {
+   "at": 4,
+   "src": "r4",
+   "from": 28.6,
+   "freeze": true,
+   "intro": "r4"
+  },
+  {
+   "at": 5,
+   "src": "r4",
+   "from": 68.5
+  },
+  {
+   "at": 6,
+   "src": "r4",
+   "from": 74.0
+  },
+  {
+   "at": 7,
+   "src": "meme01",
+   "from": 4.3,
+   "meme": true
+  },
+  {
+   "at": 8,
+   "src": "r3",
+   "from": 12.8,
+   "freeze": true,
+   "intro": "r3"
+  },
+  {
+   "at": 9,
+   "src": "r3",
+   "from": 0.8
+  },
+  {
+   "at": 10,
+   "src": "r3",
+   "from": 8.6
+  },
+  {
+   "at": 11,
+   "src": "r2",
+   "from": 1.0,
+   "freeze": true,
+   "intro": "r2"
+  },
+  {
+   "at": 12,
+   "src": "r2",
+   "from": 0.0
+  },
+  {
+   "at": 14,
+   "src": "r1",
+   "from": 1.4,
+   "freeze": true,
+   "intro": "r1"
+  },
+  {
+   "at": 16,
+   "src": "r1",
+   "from": 0.0
+  },
+  {
+   "at": 18,
+   "src": "r1",
+   "from": 2.9,
+   "freeze": true
+  }
  ],
  "extraSfx": []
 }
