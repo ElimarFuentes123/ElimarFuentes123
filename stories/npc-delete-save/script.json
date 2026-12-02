@@ -1,0 +1,18 @@
+{
+ "title": "The player was about to delete our whole world",
+ "series": "NPC Nico (In This World) - episode 8 (posted as Part 7)",
+ "tts": {"engine": "kokoro", "voice": "am_liam", "speed": 1.1, "pitch": 0, "note": "user's chosen NPC Nico voice (Liam from their MP3)"},
+ "gap": 0.1,
+ "musicSwitchLine": 3,
+ "lines": [
+  { "text": "The player was about to delete our whole world. And I had *ten seconds* to stop him.", "shots": ["hook_delete", "nico_panic"], "sfx": [["thunder", 0.0], ["heartbeat", 0.7]] },
+  { "text": "When a save gets deleted, everything here just disappears.", "shots": ["city_fade"], "sfx": [["whoosh", 0.6]] },
+  { "text": "My mom. My dog. Even the guy who owes me *five bucks*.", "shots": ["mom_wave", "dog", "five_bucks"], "sfx": [["pop", 0.1], ["pop", 0.4], ["laugh", 0.85]] },
+  { "text": "NPCs can't talk to the player. So I ran to the plaza and grabbed *everyone*.", "shots": ["run_plaza", "grab_people"], "sfx": [["whoosh", 0.3], ["crowd", 0.75]] },
+  { "text": "Five seconds left.", "shots": ["timer_five"], "sfx": [["heartbeat", 0.2]] },
+  { "text": "From up in the sky, the player saw it. Two hundred NPCs, standing in giant letters.", "shots": ["sky_rise", "sky_letters"], "sfx": [["sparkle", 0.8]] },
+  { "text": "*Don't*.", "shots": ["dont_reveal"], "pause": 0.5 },
+  { "text": "His cursor stopped. Then it moved, to *cancel*.", "shots": ["cursor_cancel"], "sfx": [["click", 0.85], ["cheer", 0.92]] },
+  { "text": "And that's why every NPC in this city knows how to spell don't. Because the player was about to delete our whole world.", "shots": ["crowd_cheer", "loop_delete"], "weights": [1.2, 1] }
+ ]
+}
