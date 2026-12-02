@@ -1,0 +1,22 @@
+{
+ "title": "In this world, every NPC is a terrible driver",
+ "series": "NPC Nico (In This World) - episode 7",
+ "tts": {"engine": "kokoro", "voice": "am_liam", "speed": 1.1, "pitch": 0, "note": "user's chosen NPC Nico voice (Liam from their MP3)"},
+ "gap": 0.12,
+ "musicSwitchLine": 9,
+ "lines": [
+  { "text": "In this world, every NPC is a *terrible* driver.", "shots": ["hook_redlight"], "sfx": [["thunder", 0.55]] },
+  { "text": "They run red lights. They park on the sidewalk. Grandma drives backwards on the *freeway*.", "shots": ["run_light", "sidewalk_park", "grandma_reverse"], "sfx": [["whoosh", 0.1], ["pop", 0.45], ["whoosh", 0.8]] },
+  { "text": "So when I turned sixteen, I made a promise. I'd be the first *good* driver in the whole city.", "shots": ["birthday", "nico_promise"], "sfx": [["pop", 0.15], ["sparkle", 0.8]], "pop": [[0.05, "SWEET 16", "#ff3e9a"]] },
+  { "text": "The DMV lady, Mrs. Patterson, had seen it all. She brought a *helmet*.", "shots": ["dmv_front", "patterson_helmet"], "sfx": [["laugh", 0.85]] },
+  { "text": "I buckled up. Checked my mirrors. Hands at ten and two.", "shots": ["buckle", "mirrors", "ten_two"], "sfx": [["click", 0.1], ["click", 0.45], ["click", 0.8]] },
+  { "text": "Then I did something nobody in this city had ever done. I stopped at a *stop sign*.", "shots": ["approach_stop", "full_stop"], "pop": [[0.8, "FULL STOP", "#e53935"]] },
+  { "text": "The car behind me had never seen that before.", "shots": ["rear_end"], "sfx": [["thunder", 0.5]] },
+  { "text": "Neither had the one behind him. Or the twelve behind *him*.", "shots": ["pileup", "pileup_wide"], "sfx": [["thunder", 0.2], ["thunder", 0.5], ["thunder", 0.8]], "pop": [[0.7, "14 CAR PILEUP", "#ffd23b"]] },
+  { "text": "I used my blinker, and a bus drove into the ocean.", "shots": ["blinker", "bus_ocean"], "sfx": [["clicks", 0.2], ["thunder", 0.8]] },
+  { "text": "By the end of the test, half the city was upside down. Mrs. Patterson looked at her clipboard for a long time.", "shots": ["chaos_city", "clipboard"], "pause": 0.4 },
+  { "text": "A hundred out of a hundred. Worst day of my *life*.", "shots": ["perfect_score"], "sfx": [["sparkle", 0.3]], "pop": [[0.25, "100/100", "#3cff8a"]] },
+  { "text": "Then I looked in my mirror. It was the player. Driving at the speed limit. Using his blinker.", "shots": ["mirror_player", "player_blinker"], "sfx": [["clicks", 0.7]] },
+  { "text": "In this world, nobody drives safe. Now there's two of us. Follow for part eight.", "shots": ["end_drive", "follow_card"] }
+ ]
+}
