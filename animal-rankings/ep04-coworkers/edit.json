@@ -1,0 +1,30 @@
+{
+ "sources": {
+  "hook": {"file": "build/clips/hook.mp4", "fit": "cover"},
+  "r5": {"file": "build/clips/r5.mp4", "fit": "cover"},
+  "r4": {"file": "build/clips/r4.mp4", "fit": "cover"},
+  "r3": {"file": "build/clips/r3.mp4", "fit": "cover"},
+  "r2": {"file": "build/clips/r2.mp4", "crop": "716:1280:2:0", "fit": "cover"},
+  "r1": {"file": "build/clips/r1.mp4", "fit": "cover"},
+  "meme12": {"file": "build/memes/meme12.mp4", "crop": "1080:1160:0:280", "fit": "fitw"}
+ },
+ "shots": [
+  {"at": 0, "src": "hook", "from": 0.0},
+  {"at": 2, "src": "r5", "from": 3.0, "freeze": true, "intro": "r5"},
+  {"at": 3, "src": "r5", "from": 1.5},
+  {"at": 3, "offset": 1.9, "src": "meme12", "from": 0.8, "meme": true},
+  {"at": 4, "src": "r4", "from": 10.0, "freeze": true, "intro": "r4"},
+  {"at": 5, "src": "r4", "from": 0.0},
+  {"at": 6, "src": "r4", "from": 9.0},
+  {"at": 7, "src": "r3", "from": 1.0, "freeze": true, "intro": "r3"},
+  {"at": 8, "src": "r3", "from": 0.0},
+  {"at": 10, "src": "r2", "from": 3.7, "freeze": true, "intro": "r2"},
+  {"at": 11, "src": "r2", "from": 9.0},
+  {"at": 12, "src": "r2", "from": 18.0},
+  {"at": 13, "src": "r1", "from": 0.5, "freeze": true, "intro": "r1"},
+  {"at": 15, "src": "r1", "from": 0.6},
+  {"at": 16, "src": "r1", "from": 4.9},
+  {"at": 17, "src": "r1", "from": 6.6, "freeze": true}
+ ],
+ "extraSfx": []
+}

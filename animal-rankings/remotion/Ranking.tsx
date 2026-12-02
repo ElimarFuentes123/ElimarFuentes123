@@ -8,7 +8,7 @@ type Shot = {src: string; start: number; end: number; intro?: string | null; mem
 export type Timeline = {
   fps: number; total: number; title: string; topic: string;
   ranks: Record<string, Rank>; lines: Line[]; words: Word[]; shots: Shot[];
-  accent?: string; tierLabel?: string; emojis?: Record<string, string>; hookSticker?: string; shakeWords?: string[];
+  accent?: string; tierLabel?: string; titleTop?: string; emojis?: Record<string, string>; hookSticker?: string; shakeWords?: string[];
 };
 
 const INK = '#14112b';
@@ -112,7 +112,7 @@ export const Ranking: React.FC<Timeline> = (T) => {
       {/* title */}
       {!inOutro && (
         <div style={{position: 'absolute', top: 150, left: 0, right: 0, textAlign: 'center', lineHeight: 1}}>
-          <div style={{fontFamily: 'Lilita', fontSize: 50, color: '#fff', letterSpacing: 2, ...stroke(10, 5)}}>RANKING ANIMALS BY</div>
+          <div style={{fontFamily: 'Lilita', fontSize: 50, color: '#fff', letterSpacing: 2, ...stroke(10, 5)}}>{T.titleTop || 'RANKING ANIMALS BY'}</div>
           <div style={{fontSize: 60, color: AC, marginTop: 10, ...stroke(13, 7)}}>{T.topic}</div>
         </div>
       )}
