@@ -620,7 +620,7 @@ export function prop(p) { props.push(p); return p; }
 
 const FILLER = new Set(['a', 'an', 'the', 'and', 'of', 'to', 'in', 'on', 'it', 'is', 'was', 'i', 'my', 'he', 'his', 'her', 'for', 'at', 'so', 'but', 'with', 'that', 'just']);
 
-export async function run({ timings, shots, captionStyle = 'lime', perFrame, overlay }) {
+export async function run({ timings, shots, captionStyle = 'lime', perFrame, overlay, noFade = false }) {
   const T = timings;
   const out = document.getElementById('out'), ctx = out.getContext('2d');
   await document.fonts.load('800 80px Cap');
@@ -670,7 +670,7 @@ export async function run({ timings, shots, captionStyle = 'lime', perFrame, ove
       ctx.shadowColor = 'transparent'; ctx.fillStyle = captionStyle === 'lime' ? '#E8FF3A' : '#ffffff'; ctx.fillText(w.w, 0, 0);
       ctx.restore();
     }
-    const fadeOut = clamp01((time - (T.duration - 1.3)) / 1.0);
+    const fadeOut = noFade ? 0 : clamp01((time - (T.duration - 1.3)) / 1.0);
     if (fadeOut > 0) { ctx.fillStyle = `rgba(0,0,0,${fadeOut})`; ctx.fillRect(0, 0, W, H); }
     return FRAME_FMT === 'png' ? out.toDataURL('image/png') : out.toDataURL('image/jpeg', 0.92);
   };

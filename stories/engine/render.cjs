@@ -29,6 +29,7 @@ const server = http.createServer((req, res) => {
   const dur = await first.evaluate(() => window.duration);
   const jobs = only ? only.map((t, i) => ({ t, name: `t${String(t).replace('.', '_')}.${FMT}` }))
     : Array.from({ length: Math.ceil(dur * fps) }, (_, i) => ({ t: i / fps, name: `${String(i).padStart(5, '0')}.${FMT}` }));
+  if (process.env.FROM_FRAME) { const f0 = +process.env.FROM_FRAME; jobs.splice(0, f0); }
   const pages = [first, ...(await Promise.all(Array.from({ length: Math.min(workers, jobs.length) - 1 }, open)))];
   let next = 0, done = 0; const t0 = Date.now();
   await Promise.all(pages.map(async (page) => {

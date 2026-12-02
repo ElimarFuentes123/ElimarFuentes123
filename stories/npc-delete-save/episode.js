@@ -102,7 +102,7 @@ function overlay(ctx, time, shot, t, d) {
   if (OVER.glitch && Math.sin(time * 23) > 0.6) { ctx.save(); for (let i = 0; i < 6; i++) { const y = (Math.sin(time * 97 + i * 13) * 0.5 + 0.5) * H, hh = 20 + i * 9; ctx.drawImage(ctx.canvas, 0, y, W, hh, (i % 2 ? 1 : -1) * 30, y, W, hh); } ctx.fillStyle = 'rgba(255,62,154,0.12)'; ctx.fillRect(0, 0, W, H); ctx.restore(); }
   FX.pre(ctx, time, t, d, null);
   hud(ctx, time, {});
-  if (OVER.countdown || OVER.dialog) { const s = secondsLeft(time); pill(ctx, `AUTO-DELETE IN 0:${String(s).padStart(2, '0')}`, W / 2, 470, 50, s <= 3 ? '#ffffff' : '#ff3e9a', s <= 3 ? 'rgba(229,56,59,0.95)' : 'rgba(18,10,36,0.88)'); }
+  if (OVER.countdown || OVER.dialog) { const s = shot.name === 'loop_delete' ? 10 : secondsLeft(time); pill(ctx, `AUTO-DELETE IN 0:${String(s).padStart(2, '0')}`, W / 2, 470, 50, s <= 3 ? '#ffffff' : '#ff3e9a', s <= 3 ? 'rgba(229,56,59,0.95)' : 'rgba(18,10,36,0.88)'); }
   if (OVER.dialog) dialog(ctx, OVER.dialog, time);
   if (OVER.how) { ctx.save(); ctx.translate(W / 2, H * 0.78); ctx.rotate(-0.08); txt(ctx, 'HOW?!', 0, 0, 130, NICO_COLORS.lime); ctx.restore(); }
   if (OVER.owes) pill(ctx, 'OWES ME $5', W / 2, 560, 64, '#ffd23b');
@@ -112,4 +112,4 @@ function overlay(ctx, time, shot, t, d) {
   for (const key of Object.keys(OVER)) delete OVER[key];
 }
 
-E.run({ timings: T, shots: S, overlay });
+E.run({ timings: T, shots: S, overlay, noFade: true });
