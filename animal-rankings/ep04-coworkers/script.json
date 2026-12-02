@@ -1,0 +1,38 @@
+{
+ "title": "Ranking animals as coworkers 💼 #shorts",
+ "topic": "AS COWORKERS",
+ "tierLabel": "HR TIER",
+ "accent": "#4fc3ff",
+ "tts": {"engine": "piper", "voice": "en_US-ryan-high", "length_scale": 0.88},
+ "gap": 0.12,
+ "lines": [
+  {"seg": "hook", "text": "Ranking animals as *coworkers*."},
+  {"seg": "hook", "text": "Number one is getting *fired*."},
+  {"seg": "r5", "text": "At number five, it's the *sloth*."},
+  {"seg": "r5", "text": "Nice guy. Replies to your email in three business *days*."},
+  {"seg": "r4", "text": "At number four, it's the *beaver*."},
+  {"seg": "r4", "text": "Works every weekend. Builds a whole dam before your morning *coffee*."},
+  {"seg": "r4", "text": "Now the boss thinks *you're* lazy."},
+  {"seg": "r3", "text": "At number three, it's the *pigeon*."},
+  {"seg": "r3", "text": "Walks around the office all day looking *busy*."},
+  {"seg": "r3", "text": "Has done *nothing* since twenty nineteen."},
+  {"seg": "r2", "text": "At number two, it's the *crow*."},
+  {"seg": "r2", "text": "You borrowed his stapler *once*."},
+  {"seg": "r2", "text": "He remembers your face. *Forever*."},
+  {"seg": "r1", "text": "And number one."},
+  {"seg": "r1", "text": "It's the *seagull*!"},
+  {"seg": "r1", "text": "He doesn't do any work. He just waits for lunch,"},
+  {"seg": "r1", "text": "and steals yours right out of your *hand*."},
+  {"seg": "outro", "text": "Which one is your coworker? Comment below."}
+ ],
+ "emojis": {"coworkers": "💼", "fired": "🔥", "days": "📧", "coffee": "☕", "you're": "😩", "busy": "📋",
+            "nothing": "🫠", "once": "📎", "forever": "👁️", "hand": "🍔"},
+ "shakeWords": ["fired", "you're", "forever", "hand"],
+ "ranks": {
+  "r5": {"n": 5, "animal": "SLOTH", "emoji": "🦥", "tier": "D", "verdict": "3 BUSINESS DAYS"},
+  "r4": {"n": 4, "animal": "BEAVER", "emoji": "🦫", "tier": "C", "verdict": "MAKES YOU LOOK BAD"},
+  "r3": {"n": 3, "animal": "PIGEON", "emoji": "🐦", "tier": "B", "verdict": "PROFESSIONALLY BUSY"},
+  "r2": {"n": 2, "animal": "CROW", "emoji": "🐦‍⬛", "tier": "A", "verdict": "HOLDS GRUDGES"},
+  "r1": {"n": 1, "animal": "SEAGULL", "emoji": "🍟", "tier": "S", "verdict": "LUNCH THIEF"}
+ }
+}
