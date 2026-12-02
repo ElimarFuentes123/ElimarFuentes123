@@ -1,0 +1,68 @@
+1
+00:00:00,150 --> 00:00:02,561
+The player was about to delete our whole world.
+
+2
+00:00:02,561 --> 00:00:04,305
+And I had ten seconds to stop him.
+
+3
+00:00:04,405 --> 00:00:05,792
+When a save gets deleted,
+
+4
+00:00:05,792 --> 00:00:07,567
+everything here just disappears.
+
+5
+00:00:07,667 --> 00:00:08,525
+My mom. My dog.
+
+6
+00:00:08,525 --> 00:00:10,585
+Even the guy who owes me five bucks.
+
+7
+00:00:10,685 --> 00:00:12,300
+NPCs can't talk to the player.
+
+8
+00:00:12,300 --> 00:00:14,615
+So I ran to the plaza and grabbed everyone.
+
+9
+00:00:14,715 --> 00:00:15,996
+Five seconds left.
+
+10
+00:00:16,096 --> 00:00:18,121
+From up in the sky, the player saw it.
+
+11
+00:00:18,121 --> 00:00:19,027
+Two hundred NPCs,
+
+12
+00:00:19,027 --> 00:00:20,413
+standing in giant letters.
+
+13
+00:00:20,513 --> 00:00:21,080
+Don't.
+
+14
+00:00:21,580 --> 00:00:23,311
+His cursor stopped. Then it moved,
+
+15
+00:00:23,311 --> 00:00:23,820
+to cancel.
+
+16
+00:00:23,920 --> 00:00:26,995
+And that's why every NPC in this city knows how to spell don't.
+
+17
+00:00:26,995 --> 00:00:29,679
+Because the player was about to delete our whole world.
+
