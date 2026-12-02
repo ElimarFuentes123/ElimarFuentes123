@@ -6,29 +6,113 @@
  "tierLabel": "GRINCH TIER",
  "accent": "#ff4d5e",
  "hookSticker": "WAIT FOR #1",
- "tts": {"engine": "piper", "voice": "en_US-ryan-high", "length_scale": 0.86},
+ "tts": {
+  "engine": "piper",
+  "voice": "en_US-ryan-high",
+  "length_scale": 0.86
+ },
  "gap": 0.08,
  "lines": [
-  {"seg": "hook", "text": "Ranking pets by how they'd ruin *Christmas*."},
-  {"seg": "r5", "text": "Number five, the *golden*."},
-  {"seg": "r5", "text": "Opened every present on December *first*."},
-  {"seg": "r4", "text": "Number four, the *puppy*."},
-  {"seg": "r4", "text": "Thinks every ornament is a *chew toy*."},
-  {"seg": "r3", "text": "Number three, the *goat*."},
-  {"seg": "r3", "text": "Didn't decorate the tree. He *ate* it."},
-  {"seg": "r2", "text": "Number two, the *zoomies* dog."},
-  {"seg": "r2", "text": "Took the whole tree *with* him."},
-  {"seg": "r1", "text": "And number one, the *cat*."},
-  {"seg": "r1", "text": "Climbs to the top, and becomes the *angel*."},
-  {"seg": "outro", "text": "Who's ruining your Christmas?"}
+  {
+   "seg": "hook",
+   "text": "Ranking pets by how they'd ruin *Christmas*."
+  },
+  {
+   "seg": "r5",
+   "text": "Number five, the *lab*."
+  },
+  {
+   "seg": "r5",
+   "text": "Opened every present on December *first*."
+  },
+  {
+   "seg": "r4",
+   "text": "Number four, the *puppy*."
+  },
+  {
+   "seg": "r4",
+   "text": "Thinks every ornament is a *chew toy*."
+  },
+  {
+   "seg": "r3",
+   "text": "Number three, the *goat*."
+  },
+  {
+   "seg": "r3",
+   "text": "Didn't decorate the tree. He *ate* it."
+  },
+  {
+   "seg": "r2",
+   "text": "Number two, the *hyper* dog."
+  },
+  {
+   "seg": "r2",
+   "text": "Took the whole tree *with* him."
+  },
+  {
+   "seg": "r1",
+   "text": "And number one, the *cat*."
+  },
+  {
+   "seg": "r1",
+   "text": "Climbs to the top, and becomes the *angel*."
+  },
+  {
+   "seg": "outro",
+   "text": "Who's ruining your Christmas?"
+  }
  ],
- "emojis": {"christmas": "🎄", "first": "🎁", "chew": "🦴", "toy": "🦴", "ate": "😋", "zoomies": "💨", "with": "🌲", "angel": "👼", "cat": "😼"},
- "shakeWords": ["ate", "with", "angel"],
+ "emojis": {
+  "christmas": "🎄",
+  "first": "🎁",
+  "chew": "🦴",
+  "toy": "🦴",
+  "ate": "😋",
+  "with": "🌲",
+  "angel": "👼",
+  "cat": "😼",
+  "hyper": "💨"
+ },
+ "shakeWords": [
+  "ate",
+  "with",
+  "angel"
+ ],
  "ranks": {
-  "r5": {"n": 5, "animal": "GOLDEN", "emoji": "🐕", "tier": "D", "verdict": "NO PATIENCE"},
-  "r4": {"n": 4, "animal": "PUPPY", "emoji": "🐶", "tier": "C", "verdict": "ORNAMENT EATER"},
-  "r3": {"n": 3, "animal": "GOAT", "emoji": "🐐", "tier": "B", "verdict": "ATE THE TREE"},
-  "r2": {"n": 2, "animal": "ZOOMIES DOG", "emoji": "💨", "tier": "A", "verdict": "TREE: GONE"},
-  "r1": {"n": 1, "animal": "CAT", "emoji": "🐈", "tier": "S", "verdict": "THE GRINCH"}
+  "r5": {
+   "n": 5,
+   "animal": "LAB",
+   "emoji": "🐕",
+   "tier": "D",
+   "verdict": "NO PATIENCE"
+  },
+  "r4": {
+   "n": 4,
+   "animal": "PUPPY",
+   "emoji": "🐶",
+   "tier": "C",
+   "verdict": "ORNAMENT EATER"
+  },
+  "r3": {
+   "n": 3,
+   "animal": "GOAT",
+   "emoji": "🐐",
+   "tier": "B",
+   "verdict": "ATE THE TREE"
+  },
+  "r2": {
+   "n": 2,
+   "animal": "HYPER DOG",
+   "emoji": "💨",
+   "tier": "A",
+   "verdict": "TREE: GONE"
+  },
+  "r1": {
+   "n": 1,
+   "animal": "CAT",
+   "emoji": "🐈",
+   "tier": "S",
+   "verdict": "THE GRINCH"
+  }
  }
 }

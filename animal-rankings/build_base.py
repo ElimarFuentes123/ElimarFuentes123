@@ -16,6 +16,7 @@ os.makedirs("build/shots", exist_ok=True)
 
 def vf_for(src, speed=1.0, freeze=False):
     crop = f"crop={src['crop']}," if src.get("crop") else ""
+    crop += f"{src['pre']}," if src.get("pre") else ""
     sharp = "unsharp=5:5:0.6:5:5:0.0"
     if src.get("fit") == "fitw":
         return (f"[0:v]{crop}setsar=1,split[a][b];"

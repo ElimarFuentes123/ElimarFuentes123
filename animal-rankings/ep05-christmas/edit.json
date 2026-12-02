@@ -1,0 +1,104 @@
+{
+ "sources": {
+  "r5": {
+   "file": "build/clips/r5.mp4",
+   "crop": "900:1600:90:320",
+   "fit": "cover"
+  },
+  "r4": {
+   "file": "build/clips/r4.mp4",
+   "crop": "1032:1406:0:0",
+   "pre": "eq=brightness=0.06:gamma=1.35:saturation=1.1",
+   "fit": "cover"
+  },
+  "r3": {
+   "file": "build/clips/r3.mp4",
+   "fit": "cover"
+  },
+  "r2": {
+   "file": "build/clips/r2.mp4",
+   "fit": "cover"
+  },
+  "r1": {
+   "file": "build/clips/r1.mp4",
+   "fit": "cover"
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "src": "r1",
+   "from": 3.0
+  },
+  {
+   "at": 1,
+   "src": "r5",
+   "from": 11.0,
+   "intro": "r5"
+  },
+  {
+   "at": 2,
+   "src": "r5",
+   "from": 14.0
+  },
+  {
+   "at": 3,
+   "src": "r4",
+   "from": 0.2,
+   "intro": "r4"
+  },
+  {
+   "at": 4,
+   "src": "r4",
+   "from": 1.0
+  },
+  {
+   "at": 5,
+   "src": "r3",
+   "from": 5.0,
+   "intro": "r3"
+  },
+  {
+   "at": 6,
+   "src": "r3",
+   "from": 19.5
+  },
+  {
+   "at": 7,
+   "src": "r2",
+   "from": 0.0,
+   "intro": "r2"
+  },
+  {
+   "at": 8,
+   "src": "r2",
+   "from": 1.4,
+   "speed": 0.6
+  },
+  {
+   "at": 9,
+   "src": "r1",
+   "from": 0.0,
+   "intro": "r1"
+  },
+  {
+   "at": 10,
+   "src": "r1",
+   "from": 8.0
+  },
+  {
+   "at": 11,
+   "src": "r1",
+   "from": 5.0,
+   "freeze": true
+  }
+ ],
+ "extraSfx": [
+  {
+   "type": "boom",
+   "line": 8,
+   "offset": 0.5,
+   "gain": 0.8
+  }
+ ]
+}
