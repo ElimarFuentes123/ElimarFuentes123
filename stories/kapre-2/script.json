@@ -1,0 +1,266 @@
+{
+ "title": "Kapre | Part 2 - If you wake up with your shirt inside out, don't fix it",
+ "series": "FOLKLORE AT 3AM",
+ "audio": "horror_audio",
+ "mix": {
+  "music": 0.3,
+  "sfx": 0.62
+ },
+ "tts": {
+  "engine": "clone",
+  "ref": "voices/horror_narrator_ref.mp3",
+  "exaggeration": 0.4,
+  "cfg": 0.5,
+  "speed": 1.0,
+  "note": "user's main voice (stories/voices/horror_narrator_ref.mp3), cloned locally with Chatterbox"
+ },
+ "gap": 0.22,
+ "lines": [
+  {
+   "text": "In the Philippines, if you wake up with your shirt inside out, *don't* fix it.",
+   "shots": [
+    "hook_shirt",
+    "hook_tree"
+   ],
+   "sfx": [
+    [
+     "hit",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Something turned it for you. And it had a *reason*.",
+   "shots": [
+    "kapre_eyes_rain"
+   ],
+   "sfx": [
+    [
+     "sting",
+     0.6
+    ]
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "Last time, my big brother Jun called me at 3:07 a.m. from under the old balete tree.",
+   "shots": [
+    "recap_phone",
+    "recap_tree"
+   ]
+  },
+  {
+   "text": "So I grabbed my keys, and I drove out there in the rain.",
+   "shots": [
+    "car_door",
+    "car_drive"
+   ],
+   "sfx": [
+    [
+     "door",
+     0.35
+    ],
+    [
+     "engine",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "My headlights found him right where he said he'd be. Shirt inside out. Not *moving*.",
+   "shots": [
+    "headlights_find",
+    "jun_frozen"
+   ],
+   "sfx": [
+    [
+     "hit",
+     0.92
+    ]
+   ]
+  },
+  {
+   "text": "He looked at me and whispered, I didn't turn it. I woke up like this.",
+   "shots": [
+    "jun_whisper"
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "Then I smelled it. Cigar smoke. Sweet and *heavy*.",
+   "shots": [
+    "smoke_car",
+    "me_smell"
+   ]
+  },
+  {
+   "text": "Way up in the branches, a red light was *watching* us.",
+   "shots": [
+    "ember_watch"
+   ],
+   "sfx": [
+    [
+     "sting",
+     0.55
+    ]
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "And I remembered the last thing Lola ever told me.",
+   "shots": [
+    "lola_bed"
+   ],
+   "sfx": [
+    [
+     "monitor",
+     0.0
+    ]
+   ]
+  },
+  {
+   "text": "The kapre never trapped your brother. It was keeping him off the *bridge*.",
+   "shots": [
+    "lola_close"
+   ],
+   "sfx": [
+    [
+     "hit",
+     0.88
+    ]
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Back in 2009, the night Jun got lost, the old bamboo bridge at the end of our road *collapsed* into the river.",
+   "shots": [
+    "flash_river",
+    "flash_collapse"
+   ],
+   "sfx": [
+    [
+     "river",
+     0.0
+    ],
+    [
+     "crack",
+     0.72
+    ]
+   ],
+   "weights": [
+    1,
+    1.2
+   ]
+  },
+  {
+   "text": "Jun crossed that bridge every single night. That night, he walked in circles until it was *gone*.",
+   "shots": [
+    "flash_loop",
+    "flash_gone"
+   ]
+  },
+  {
+   "text": "So I looked up at the tree, and I asked, what's on the road tonight?",
+   "shots": [
+    "me_ask",
+    "canopy_listen"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "The red light drifted down, slow, and floated past my car, toward the road home.",
+   "shots": [
+    "ember_drift",
+    "ember_past_car"
+   ],
+   "sfx": [
+    [
+     "riser",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Fifty yards ahead, a power line was down across the road. *Sparking* in the rain.",
+   "shots": [
+    "wire_reveal",
+    "wire_sparks"
+   ],
+   "sfx": [
+    [
+     "spark",
+     0.25
+    ],
+    [
+     "hit",
+     0.3
+    ],
+    [
+     "spark",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "If we'd driven home, we would've hit it in the dark.",
+   "shots": [
+    "wire_pov"
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "We stayed under the balete until sunrise. The red light never went out.",
+   "shots": [
+    "wait_night",
+    "sunrise"
+   ],
+   "sfx": [
+    [
+     "release",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Before we left, Jun set a pack of cigars at its roots, and said, thank you, po.",
+   "shots": [
+    "cigar_gift",
+    "jun_thanks"
+   ]
+  },
+  {
+   "text": "Last week, Jun's son came down to breakfast with his shirt inside out.",
+   "shots": [
+    "kitchen_wide",
+    "son_shirt"
+   ],
+   "sfx": [
+    [
+     "sting",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "He's six. He said, the tall man in the tree did it, so I'd be *safe*.",
+   "shots": [
+    "son_close",
+    "final_tree"
+   ],
+   "sfx": [
+    [
+     "hit",
+     0.92
+    ]
+   ],
+   "pause": 0.5
+  },
+  {
+   "text": "Which country's legend should we tell next? Let me know in the comments.",
+   "shots": [
+    "end_card"
+   ]
+  }
+ ],
+ "ambience": "rain"
+}

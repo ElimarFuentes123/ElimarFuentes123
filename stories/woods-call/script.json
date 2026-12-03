@@ -1,0 +1,239 @@
+{
+ "title": "If the woods call your name at night, DON'T answer",
+ "series": "FOLKLORE AT 3AM",
+ "audio": "horror_audio",
+ "mix": {
+  "music": 0.3,
+  "sfx": 0.62
+ },
+ "music": {
+  "calm": [
+   16
+  ]
+ },
+ "tts": {
+  "engine": "clone",
+  "ref": "voices/horror_narrator_ref.mp3",
+  "python": "python3",
+  "exaggeration": 0.4,
+  "cfg": 0.5,
+  "speed": 1.0,
+  "note": "user's main voice (stories/voices/horror_narrator_ref.mp3), cloned locally with Chatterbox"
+ },
+ "gap": 0.22,
+ "lines": [
+  {
+   "text": "In the Appalachian Mountains,",
+   "shots": [
+    "intro"
+   ],
+   "pause": 0.05,
+   "sfx": [
+    [
+     "whoosh",
+     0.05
+    ],
+    [
+     "thud",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "if you hear someone call your name from the woods,",
+   "shots": [
+    "woods_wide",
+    "woods_push"
+   ],
+   "sfx": [
+    [
+     "rustle",
+     0.5
+    ]
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "*don't* answer.",
+   "shots": [
+    "figure_eyes"
+   ],
+   "sfx": [
+    [
+     "hit",
+     0.05
+    ]
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "My grandma Ruth taught me that rule the summer I turned ten, at her cabin in West Virginia.",
+   "shots": [
+    "cabin_day",
+    "grandma_porch"
+   ]
+  },
+  {
+   "text": "I thought it was just something grown-ups say to keep kids inside after dark.",
+   "shots": [
+    "danny_eyeroll"
+   ]
+  },
+  {
+   "text": "Then one night, at exactly 3 a.m., I woke up to my mom's voice.",
+   "shots": [
+    "bed_clock",
+    "danny_wake"
+   ],
+   "sfx": [
+    [
+     "sting",
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "Danny... come outside, sweetheart.",
+   "shots": [
+    "woods_call"
+   ],
+   "voicefx": "eerie",
+   "sfx": [
+    [
+     "rustle",
+     0.2
+    ]
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "But my mom was four hundred miles away, back home in Ohio.",
+   "shots": [
+    "danny_shock"
+   ]
+  },
+  {
+   "text": "I looked out the window. Something tall was standing right where the porch light ends.",
+   "shots": [
+    "window_pov",
+    "figure_far"
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Danny, it's Mom. Open the door.",
+   "shots": [
+    "figure_closer"
+   ],
+   "voicefx": "eerie",
+   "sfx": [
+    [
+     "hit",
+     0.85
+    ]
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "My hand was on the doorknob when Grandma grabbed my wrist.",
+   "shots": [
+    "door_hand",
+    "grandma_grab"
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.62
+    ]
+   ]
+  },
+  {
+   "text": "She didn't even look outside. She just whispered, that's *not* your mother.",
+   "shots": [
+    "grandma_whisper"
+   ]
+  },
+  {
+   "text": "We sat on the floor until sunrise, and it called my name all night.",
+   "shots": [
+    "floor_wait",
+    "door_shadow"
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0.3
+    ]
+   ]
+  },
+  {
+   "text": "Then, around five, it stopped using my mom's voice,",
+   "shots": [
+    "floor_close"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "and started using *Grandma's*.",
+   "shots": [
+    "figure_eyes2"
+   ],
+   "sfx": [
+    [
+     "hit",
+     0.45
+    ]
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "In the morning, there were footprints in the mud. They walked right up to the door, and never walked *away*.",
+   "shots": [
+    "dawn_prints",
+    "prints_door"
+   ],
+   "sfx": [
+    [
+     "hit",
+     0.92
+    ]
+   ]
+  },
+  {
+   "text": "Grandma's been gone for two years now.",
+   "shots": [
+    "empty_chair"
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "Last night, at 3 a.m., my phone rang. It was *Grandma's* number.",
+   "shots": [
+    "phone_call"
+   ],
+   "sfx": [
+    [
+     "phone",
+     0.3
+    ],
+    [
+     "hit",
+     0.88
+    ]
+   ]
+  },
+  {
+   "text": "I didn't answer.",
+   "shots": [
+    "adult_dark",
+    "end_woods"
+   ],
+   "pause": 0.2
+  }
+ ]
+}
