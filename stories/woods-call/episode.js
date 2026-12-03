@@ -222,7 +222,7 @@ const chunks = []; {
   chunks.forEach((c, i) => { const nx = chunks[i + 1], ln = T.lines[c.line]; c.end = nx && nx.line === c.line ? nx.start : ln.end + 0.3; });
 }
 const CAP_Y = 0.70;
-const KEYW = new Set(['DANNY', 'DANNY...', 'GRANDMA', "GRANDMA'S", "GRANDMA'S.", 'MOM', "MOM'S", '3', 'A.M.', 'A.M.,', 'WOODS', 'WOODS,', 'DOOR.', 'FOOTPRINTS', 'NEVER', 'TALL']);
+const KEYW = new Set(['DANNY', 'DANNY...', 'GRANDMA', "GRANDMA'S", "GRANDMA'S.", 'VOICE.', 'MOM', "MOM'S", '3', 'A.M.', 'A.M.,', 'WOODS', 'WOODS,', 'DOOR.', 'FOOTPRINTS', 'NEVER', 'TALL']);
 function caption2(ctx, time) {
   const c = chunks.find((x) => time >= x.start && time < x.end); if (!c || c.line === 0) return;
   const size = 100, pop = 1 + 0.12 * Math.max(0, 1 - (time - c.start) / 0.09);
