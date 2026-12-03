@@ -1,0 +1,387 @@
+{
+ "title": "You Have 6 Hours Before a Category 5 Typhoon Hits | The Last Signal Pt. 1",
+ "series": "THE LAST SIGNAL",
+ "audio": "storm_audio",
+ "mix": {
+  "music": 0.26,
+  "sfx": 0.6
+ },
+ "tts": {
+  "engine": "kokoro",
+  "voice": "am_liam",
+  "speed": 0.96,
+  "pitch": 0,
+  "note": "In This Town channel voice (Kokoro match for ElevenLabs Liam; EL credits at 0 on 2026-12-03)"
+ },
+ "gap": 0.34,
+ "calm": [
+  10,
+  11,
+  12,
+  13
+ ],
+ "lines": [
+  {
+   "text": "At 4:47 a.m., your phone *screams*.",
+   "shots": [
+    "phone_wake"
+   ],
+   "sfx": [
+    [
+     "alert",
+     0.0
+    ]
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Emergency alert. Super Typhoon Kalos. *Signal Number Five*.",
+   "shots": [
+    "phone_read"
+   ],
+   "sfx": [
+    [
+     "hit",
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "That's the highest typhoon warning the Philippines has.",
+   "shots": [
+    "sat_wide"
+   ]
+  },
+  {
+   "text": "And it's headed straight for *Cebu City*.",
+   "shots": [
+    "sat_cebu"
+   ],
+   "sfx": [
+    [
+     "hit",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Over three million people live in Metro Cebu. And you're *one* of them.",
+   "shots": [
+    "city_people"
+   ]
+  },
+  {
+   "text": "Winds up to a hundred and sixty miles per hour. Landfall in *six hours*.",
+   "shots": [
+    "city_storm",
+    "palms_bend"
+   ],
+   "sfx": [
+    [
+     "thunder",
+     0.3
+    ],
+    [
+     "tick",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "And you're not alone. Mom's asleep down the hall.",
+   "shots": [
+    "mom_sleep"
+   ]
+  },
+  {
+   "text": "Your little sister is curled up next to Bantay, the dog.",
+   "shots": [
+    "sister_dog"
+   ]
+  },
+  {
+   "text": "And Dad? He's stuck on a night shift across town.",
+   "shots": [
+    "dad_shift"
+   ]
+  },
+  {
+   "text": "You text him. Delivered. No reply.",
+   "shots": [
+    "dad_text"
+   ],
+   "sfx": [
+    [
+     "phone",
+     0.2
+    ]
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Yesterday, nobody cared.",
+   "shots": [
+    "flash_street"
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.0
+    ]
+   ]
+  },
+  {
+   "text": "People said it would turn. They *always* say it'll turn.",
+   "shots": [
+    "flash_jeep",
+    "flash_talk"
+   ]
+  },
+  {
+   "text": "Even your neighbor, Mang Tonyo, laughed. He said, I've survived twenty typhoons. This one's *nothing*.",
+   "shots": [
+    "flash_tonyo"
+   ]
+  },
+  {
+   "text": "Some people bought rice, water, and batteries. Most people just went to bed.",
+   "shots": [
+    "flash_store",
+    "flash_dark"
+   ]
+  },
+  {
+   "text": "Then the lights *flicker*.",
+   "shots": [
+    "room_flicker"
+   ],
+   "sfx": [
+    [
+     "flicker",
+     0.45
+    ]
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "The wind is pushing on the window. And outside, it's quiet. *Too* quiet.",
+   "shots": [
+    "window_push",
+    "street_quiet"
+   ],
+   "sfx": [
+    [
+     "gust",
+     0.1
+    ]
+   ]
+  },
+  {
+   "text": "Then you hear it. Tin roofs, rattling all the way down the street.",
+   "shots": [
+    "roofs_rattle"
+   ],
+   "sfx": [
+    [
+     "rattle",
+     0.15
+    ]
+   ]
+  },
+  {
+   "text": "You check the house. One flashlight. Half a pack of water. And your phone is at *twenty-three percent*.",
+   "shots": [
+    "supplies_wide",
+    "supplies_close"
+   ],
+   "sfx": [
+    [
+     "tick",
+     0.35
+    ],
+    [
+     "tick",
+     0.55
+    ],
+    [
+     "tick",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "No radio. No candles. And the store down the block doesn't open until *seven*.",
+   "shots": [
+    "store_closed"
+   ]
+  },
+  {
+   "text": "Somewhere out there, the ocean is *rising*.",
+   "shots": [
+    "ocean_surge"
+   ],
+   "sfx": [
+    [
+     "thunder",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "And your house is only two blocks from the sea.",
+   "shots": [
+    "house_sea"
+   ],
+   "sfx": [
+    [
+     "gust",
+     0.3
+    ]
+   ]
+  },
+  {
+   "text": "Back in 2021, Typhoon Odette tore through Cebu.",
+   "shots": [
+    "odette_street"
+   ],
+   "sfx": [
+    [
+     "gust",
+     0.2
+    ]
+   ]
+  },
+  {
+   "text": "People who were ready lost their roofs. People who *weren't* lost a lot more.",
+   "shots": [
+    "odette_roof"
+   ],
+   "sfx": [
+    [
+     "crash",
+     0.3
+    ]
+   ]
+  },
+  {
+   "text": "Some neighborhoods went without power for *weeks*.",
+   "shots": [
+    "odette_dark"
+   ]
+  },
+  {
+   "text": "Your bed is still warm. Your eyes are heavy. It's not even five a.m.",
+   "shots": [
+    "bed_warm"
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Maybe they're wrong. Maybe it turns. It always turns, right?",
+   "shots": [
+    "bed_doubt"
+   ],
+   "pause": 0.5
+  },
+  {
+   "text": "You have six hours. Maybe *less*.",
+   "shots": [
+    "countdown"
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0.0
+    ],
+    [
+     "heartbeat",
+     0.5
+    ]
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Every choice from here matters. And every second *counts*.",
+   "shots": [
+    "countdown_2"
+   ],
+   "sfx": [
+    [
+     "tick",
+     0.2
+    ],
+    [
+     "tick",
+     0.5
+    ],
+    [
+     "tick",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "So, what do you do?",
+   "shots": [
+    "choice_dark"
+   ],
+   "sfx": [
+    [
+     "hit",
+     0.5
+    ]
+   ],
+   "pause": 0.45
+  },
+  {
+   "text": "A. Get up. Pack an emergency go-bag. Wake everyone.",
+   "shots": [
+    "choice_a"
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.02
+    ]
+   ]
+  },
+  {
+   "text": "B. Ignore it. It'll turn. Go back to sleep.",
+   "shots": [
+    "choice_b"
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.02
+    ]
+   ]
+  },
+  {
+   "text": "Choose wrong, and this could be your *last signal*.",
+   "shots": [
+    "title_drop"
+   ],
+   "sfx": [
+    [
+     "hit",
+     0.7
+    ]
+   ],
+   "pause": 0.5
+  },
+  {
+   "text": "Comment A or B. Your choice decides how this *ends*.",
+   "shots": [
+    "choice_end"
+   ],
+   "sfx": [
+    [
+     "thunder",
+     0.6
+    ]
+   ],
+   "pause": 2.4
+  }
+ ]
+}
