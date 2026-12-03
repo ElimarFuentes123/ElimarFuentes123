@@ -334,7 +334,7 @@
    "pause": 0.45
   },
   {
-   "text": "A. Get up. Pack an emergency go-bag. Wake everyone.",
+   "text": "Option A. Get up. Pack an emergency go-bag. Wake everyone.",
    "shots": [
     "choice_a"
    ],
@@ -346,7 +346,7 @@
    ]
   },
   {
-   "text": "B. Ignore it. It'll turn. Go back to sleep.",
+   "text": "Option B. Ignore it. It'll turn. Go back to sleep.",
    "shots": [
     "choice_b"
    ],
@@ -371,7 +371,7 @@
    "pause": 0.5
   },
   {
-   "text": "Comment A or B. Your choice decides how this *ends*.",
+   "text": "Comment A, or B. Your choice decides how this *ends*.",
    "shots": [
     "choice_end"
    ],

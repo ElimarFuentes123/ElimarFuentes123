@@ -289,7 +289,7 @@ const chunks = []; { let wi = 0;
       c.ws.push({ t: word, emph: tok.includes('*') }); c.len += word.length + 1; if (/[.,?!]$/.test(tok.replace(/\*/g, ''))) c = null; }); });
   chunks.forEach((c, i) => { const nx = chunks[i + 1], ln = T.lines[c.line]; c.end = nx && nx.line === c.line ? nx.start : ln.end + 0.3; }); }
 const CAP_Y = 0.70;
-const KEYW = new Set(['TYPHOON', 'KALOS.', 'CEBU', 'SIGNAL', 'FIVE', 'ODETTE', 'GO-BAG.', 'SLEEP.', 'A.', 'B.', 'A', 'B']);
+const KEYW = new Set(['TYPHOON', 'KALOS.', 'CEBU', 'SIGNAL', 'FIVE', 'ODETTE', 'GO-BAG.', 'SLEEP.', 'A.', 'B.', 'A', 'B', 'A,']);
 function caption(ctx, time) {
   const c = chunks.find((x) => time >= x.start && time < x.end); if (!c) return;
   const size = 96, pop = 1 + 0.12 * Math.max(0, 1 - (time - c.start) / 0.09);
