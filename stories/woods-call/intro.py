@@ -191,19 +191,19 @@ def frame(i):
                 lines = [ch[:2], ch[2:]]
                 for li, ln in enumerate([l for l in lines if l]):
                     txt = " ".join(words[j][0].upper() for j in ln)
-                    wdt = d.textlength(txt, font=f) + 20 * (len(ln) - 1)
+                    wdt = d.textlength(txt, font=f) + 40 * (len(ln) - 1)
                     x = W / 2 - wdt / 2
                     yy = 1380 + li * 118
                     for j in ln:
                         wd = words[j][0]
                         on = t >= words[j][1] + VO - 0.03
                         if on:
-                            pop = 1 + 0.18 * max(0, 1 - (t - words[j][1] - VO) / 0.12)
+                            pop = 1 + 0.10 * max(0, 1 - (t - words[j][1] - VO) / 0.12)
                             col = KEY.get(wd, (255, 255, 255))
                             ff = font(int(96 * pop))
                             ww = d.textlength(wd.upper(), font=f)
                             d.text((x + ww / 2, yy), wd.upper(), font=ff, fill=col + (255,), anchor="mm", stroke_width=9, stroke_fill=(0, 0, 0))
-                        x += d.textlength(wd.upper(), font=f) + 20
+                        x += d.textlength(wd.upper(), font=f) + 40
     base = Image.alpha_composite(base, ov)
 
     base.convert("RGB").save(f"{HERE}/build/intro/{i:05d}.jpg", quality=96)
