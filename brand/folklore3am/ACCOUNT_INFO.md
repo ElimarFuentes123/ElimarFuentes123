@@ -46,9 +46,9 @@ If it's taken, try these backups in order: `@3am.folklore` → `@threeamfolklore
 
 ## Channel description (Customization → Profile → Description)
 ```
-Every country has a rule you don't break after dark.
+Every place has a rule you don't break after dark.
 
-In Brazil, you don't whistle back at the forest.
+In the Appalachian Mountains, you don't answer when the woods call your name.
 In Japan, you don't look at the tall woman behind the hedge.
 In the Philippines, you don't look up when you smell cigar smoke under a big tree.
 
@@ -62,7 +62,7 @@ each one told like it really happened to someone's family.
 ## Settings (YouTube Studio → Settings)
 - **Channel → Basic info → Country:** pick the country you **actually live in** (the Philippines). YouTube and AdSense need your real country for monetization and payments. It does **not** limit who watches you: US viewers come from the English language, titles and tags.
 - **Channel → Basic info → Keywords:**
-  `scary stories, folklore, urban legends, horror stories, creepy legends, world folklore, animated horror, true scary stories, horror shorts, scary legends from around the world`
+  `scary stories, folklore, urban legends, horror stories, creepy legends, american folklore, appalachian legends, world folklore, animated horror, true scary stories, horror shorts, scary legends from around the world`
 - **Upload defaults → Basic info:** Video language **English**, Title and description language **English**.
 - **Upload defaults → Advanced:** Category **Film & Animation** (change it from Gaming on the old Vice City Files channel). Captions certification: none.
 - **Channel → Advanced settings → Audience:** "No, set this channel as not made for kids." These are horror stories.
