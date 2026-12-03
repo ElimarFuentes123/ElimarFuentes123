@@ -1,0 +1,24 @@
+{
+ "title": "In this town, every kid gets a free haircut before the first day of school",
+ "tts": {"engine": "kokoro", "voice": "am_liam", "speed": 0.96, "pitch": 0, "note": "channel voice match (ElevenLabs Liam TX3LPaxmHKxFdv7VOQHJ)"},
+ "gap": 0.14,
+ "musicSwitchLine": 5,
+ "music": {},
+ "hook": {"text": "Why is this barber|cutting kids' hair for FREE? ✂️", "dur": 1.8},
+ "endCard": "Follow for the next town 🏘️",
+ "lines": [
+  { "text": "In this town, every kid gets a free haircut before the first day of school. At Mister Ray's. No questions asked.", "shots": ["open_cut", "storefront"], "grade": "warm", "pop": [["✂️", 0.4]] },
+  { "text": "The line starts at 6 AM. It goes around the *block*.", "shots": ["line_wide"], "grade": "warm" },
+  { "text": "Thirty years, he's never charged a kid. And I found out *why*.", "shots": ["ray_close"], "grade": "warm", "pop": [["🤔", 0.6]] },
+  { "text": "My mom says he's losing money. His rent went up *again*.", "shots": ["mom_talk", "empty_register"], "grade": "happy" },
+  { "text": "This year, there was a sign in his window. *Closing September first*.", "shots": ["closing_sign"], "grade": "cool", "pop": [["😢", 0.75]] },
+  { "text": "So I asked him. Why do it for free?", "shots": ["kid_asks"], "grade": "warm", "pause": 0.2 },
+  { "text": "He showed me an old photo. A little boy with a *terrible* haircut.", "shots": ["photo"], "grade": "warm" },
+  { "text": "He said, my mom cut it with kitchen scissors. We couldn't pay a barber. The whole class *laughed*.", "shots": ["flash_kitchen", "flash_laugh"], "grade": "flashback", "sfx": [["laugh", 0.8]] },
+  { "text": "I stopped going to school. Until an old barber named Joe cut it for free.", "shots": ["flash_sad", "flash_joe"], "grade": "flashback" },
+  { "text": "So now, no kid here walks into school *ashamed*.", "shots": ["ray_cut2"], "grade": "warm", "pop": [["❤️", 0.6]] },
+  { "text": "So I told everyone. Next morning, the line was back. But this time, it was the *dads*.", "shots": ["kid_phone", "dads_line"], "grade": "happy" },
+  { "text": "And every single one of them paid *double*.", "shots": ["cash_jar"], "grade": "happy", "pop": [["💵", 0.6]], "sfx": [["cheer", 0.5]] },
+  { "text": "In this town, every kid gets a free haircut. And now, Mister Ray's shop stays *open*.", "shots": ["ray_tears", "end_pull"], "grade": "happy" }
+ ]
+}
