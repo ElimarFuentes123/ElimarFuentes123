@@ -1,0 +1,23 @@
+{
+ "title": "In this town, no kid crosses Elm Street alone",
+ "tts": {"engine": "kokoro", "voice": "am_liam", "speed": 0.96, "pitch": 0, "note": "channel voice match (ElevenLabs Liam TX3LPaxmHKxFdv7VOQHJ)"},
+ "gap": 0.14,
+ "musicSwitchLine": 6,
+ "music": {},
+ "hook": {"text": "Why does he guard|an EMPTY crosswalk? 🛑", "dur": 1.8},
+ "endCard": "Follow for the next town 🏘️",
+ "lines": [
+  { "text": "In this town, no kid crosses Elm Street alone. Because Mister Gus is *always* there.", "shots": ["open_gus", "cross_kids"], "grade": "cool", "pop": [["🛑", 0.55]] },
+  { "text": "Rain or snow. Even on *Saturdays*, with no school.", "shots": ["saturday_empty"], "grade": "cool" },
+  { "text": "Twenty-two years, he's never missed a day. And I found out *why*.", "shots": ["gus_close"], "grade": "warm", "pop": [["🤔", 0.6]] },
+  { "text": "He's seventy-one, with bad knees. The school told him to retire. He said *no*.", "shots": ["gus_knees", "principal"], "grade": "happy" },
+  { "text": "Kids think he's weird. He waves his stop sign at *empty* streets.", "shots": ["kids_laugh", "empty_wave"], "grade": "happy", "pop": [["😂", 0.3]] },
+  { "text": "So one Saturday, I asked him why. He pointed at a dent in the lamp post.", "shots": ["kid_asks", "dent"], "grade": "warm", "pause": 0.2 },
+  { "text": "He said, my son Danny crossed here alone, one Saturday in 2003. A driver didn't see him.", "shots": ["flash_danny", "flash_car"], "grade": "flashback", "sfx": [["horn", 0.85]] },
+  { "text": "So every morning, he stands where he *wasn't* that day.", "shots": ["gus_stand"], "grade": "warm", "pop": [["💔", 0.5]] },
+  { "text": "Then last week, Mister Gus got sick. And the corner was *empty*.", "shots": ["empty_corner"], "grade": "cool" },
+  { "text": "So the next morning, I put on a vest. So did twenty other kids.", "shots": ["kid_vest", "kids_vests"], "grade": "happy", "pop": [["🦺", 0.5]] },
+  { "text": "When he came back, there was a new sign on the post. *Danny's Crossing*.", "shots": ["gus_returns", "sign_reveal"], "grade": "warm", "pop": [["❤️", 0.8]] },
+  { "text": "In this town, no kid crosses Elm Street alone. And now, neither does Mister Gus.", "shots": ["gus_hug", "end_pull"], "grade": "happy" }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "title": "In this town, every driveway is shoveled before 6 AM",
+ "tts": {"engine": "kokoro", "voice": "am_liam", "speed": 0.96, "pitch": 0, "note": "channel voice match (ElevenLabs Liam TX3LPaxmHKxFdv7VOQHJ)"},
+ "gap": 0.16,
+ "musicSwitchLine": 5,
+ "music": {"bells": true},
+ "hook": {"text": "Who shovels every driveway…|before 6 AM? ❄️", "dur": 2.2},
+ "endCard": "Follow for the next town 🏘️",
+ "lines": [
+  { "text": "In this town, after every snowstorm, every driveway on Pine Street is shoveled before 6 AM. *Every* single one.", "shots": ["street_morning", "driveways_clean"], "grade": "cool", "pop": [["❄️", 0.4]] },
+  { "text": "Nobody knows who does it. Mrs. Lopez thinks it's *angels*.", "shots": ["lopez"], "grade": "happy", "pop": [["😇", 0.75]] },
+  { "text": "My dad thinks it's the city. The city says it's *not*.", "shots": ["dad_coffee", "mayor_shrug"], "grade": "happy" },
+  { "text": "And then there's Mister Hank. The grumpiest man on Pine Street.", "shots": ["hank_house"], "grade": "cool" },
+  { "text": "He never waves. He yells at kids on his lawn. Everybody *avoids* him.", "shots": ["hank_yell"], "grade": "cool", "pop": [["😠", 0.4]] },
+  { "text": "But I noticed things.", "shots": ["kid_notice"], "grade": "warm", "pause": 0.3 },
+  { "text": "His porch light is always on at four in the morning.", "shots": ["porch_light"], "grade": "night", "pop": [["💡", 0.5]] },
+  { "text": "The beat-up shovel by his door is *always* wet.", "shots": ["shovel_wet"], "grade": "cool" },
+  { "text": "And every December, he buys *forty* bags of rock salt.", "shots": ["salt_bags"], "grade": "warm", "pop": [["🧂", 0.6]], "pause": 0.3 },
+  { "text": "So one night, I set my alarm for 3:30.", "shots": ["alarm"], "grade": "night", "pop": [["⏰", 0.6]], "sfx": [["ui", 0.7]] },
+  { "text": "And there he was. Alone in the dark, shoveling Mrs. Lopez's driveway.", "shots": ["window_peek", "hank_shovel"], "grade": "night", "pause": 0.3 },
+  { "text": "He saw me. And for once, he didn't yell.", "shots": ["hank_sees"], "grade": "night", "pause": 0.35 },
+  { "text": "He said, my wife Rose slipped on an icy driveway, twenty winters ago. She never walked the same.", "shots": ["rose_flashback", "rose_cane"], "grade": "flashback", "pop": [["🌹", 0.25]], "pause": 0.35 },
+  { "text": "So nobody on this street falls. Not on my *watch*.", "shots": ["hank_close"], "grade": "night", "pause": 0.4 },
+  { "text": "So I grabbed a shovel.", "shots": ["kid_shovel"], "grade": "warm", "pause": 0.3 },
+  { "text": "Next storm, I told everyone. At 4 AM, the whole street came out, and shoveled Mister Hank's driveway *first*.", "shots": ["street_crowd", "hank_door"], "grade": "warm", "sfx": [["cheer", 0.8]] },
+  { "text": "He didn't yell. He *smiled*.", "shots": ["hank_smile"], "grade": "happy", "pop": [["❤️", 0.7]], "pause": 0.35 },
+  { "text": "In this town, every driveway is clear by 6 AM. And now, nobody shovels *alone*.", "shots": ["end_pull"], "grade": "warm" }
+ ]
+}
